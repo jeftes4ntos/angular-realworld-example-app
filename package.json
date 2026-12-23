@@ -40,7 +40,7 @@
     "zone.js": "~0.15.1"
   },
   "devDependencies": {
-    "@analogjs/vite-plugin-angular": "^1.22.4",
+    "@analogjs/vite-plugin-angular": "^3.2.1",
     "@angular/build": "20.3.9",
     "@angular/cli": "20.3.9",
     "@angular/compiler-cli": "20.3.9",
