@@ -25,9 +25,21 @@
     "2": "Entrega a imagem Docker da aplicação; depende da etapa 1 e da definição da plataforma alvo."
   },
   "risks": [
-    { "title": "Falhas de segurança altas em componentes que rodam no navegador dos usuários", "fact": "34 avisos altos em dependências de execução, incluindo Angular 20.3.9 (OSV.dev)." },
-    { "title": "Sem correções oficiais do framework", "fact": "Angular 20 saiu de suporte em 2026-11-28; Node 20 em 2026-04-30." },
-    { "title": "Ambiente de produção não reproduzível", "fact": "Nenhum Dockerfile, IaC ou pipeline de implantação no repositório." },
-    { "title": "A diferença de versões cresce a cada lançamento", "fact": "A versão mais recente do Angular já é a 22, duas majors à frente da usada." }
+    {
+      "title": "Falhas de segurança altas em componentes que rodam no navegador dos usuários",
+      "fact": "34 avisos altos em dependências de execução, incluindo Angular 20.3.9 (OSV.dev)."
+    },
+    {
+      "title": "Sem correções oficiais do framework",
+      "fact": "Angular 20 saiu de suporte em 2026-11-28; Node 20 em 2026-04-30."
+    },
+    {
+      "title": "Ambiente de produção não reproduzível",
+      "fact": "Nenhum Dockerfile, IaC ou pipeline de implantação no repositório."
+    },
+    {
+      "title": "A diferença de versões cresce a cada lançamento",
+      "fact": "A versão mais recente do Angular já é a 22, duas majors à frente da usada."
+    }
   ]
 }

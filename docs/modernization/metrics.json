@@ -25,10 +25,7 @@
       },
       "decisionsPer100Lines": 4.1,
       "complexityFactor": 0.76,
-      "uses": [
-        "core",
-        "shared"
-      ],
+      "uses": ["core", "shared"],
       "usedBy": [],
       "testFiles": 4,
       "testLines": 1262,
@@ -48,14 +45,8 @@
       },
       "decisionsPer100Lines": 5.4,
       "complexityFactor": 1,
-      "uses": [
-        "shared"
-      ],
-      "usedBy": [
-        "(racine)",
-        "features",
-        "shared"
-      ],
+      "uses": ["shared"],
+      "usedBy": ["(racine)", "features", "shared"],
       "testFiles": 2,
       "testLines": 598,
       "legacyFiles": 0,
@@ -74,9 +65,7 @@
       },
       "decisionsPer100Lines": 9.7,
       "complexityFactor": 1.5,
-      "uses": [
-        "(racine)"
-      ],
+      "uses": ["(racine)"],
       "usedBy": [],
       "testFiles": 0,
       "testLines": 0,
@@ -96,12 +85,8 @@
       },
       "decisionsPer100Lines": 0,
       "complexityFactor": 0.75,
-      "uses": [
-        "core"
-      ],
-      "usedBy": [
-        "(hors racine)"
-      ],
+      "uses": ["core"],
+      "usedBy": ["(hors racine)"],
       "testFiles": 0,
       "testLines": 0,
       "legacyFiles": 0,
@@ -120,13 +105,8 @@
       },
       "decisionsPer100Lines": 12.5,
       "complexityFactor": 1.5,
-      "uses": [
-        "core"
-      ],
-      "usedBy": [
-        "core",
-        "features"
-      ],
+      "uses": ["core"],
+      "usedBy": ["core", "features"],
       "testFiles": 0,
       "testLines": 0,
       "legacyFiles": 0,
@@ -347,10 +327,7 @@
   },
   "infrastructure": {
     "files": {
-      "ci": [
-        ".github/workflows/lint.yml",
-        ".github/workflows/playwright.yml"
-      ],
+      "ci": [".github/workflows/lint.yml", ".github/workflows/playwright.yml"],
       "containers": [],
       "iac": [],
       "kubernetes": [],
@@ -376,20 +353,12 @@
         "evidence": "node-version: '20"
       }
     ],
-    "missing": [
-      "deployment"
-    ]
+    "missing": ["deployment"]
   },
   "architecture": {
     "front": {
       "kind": "Angular 20.3.9",
-      "modules": [
-        "(hors racine)",
-        "(racine)",
-        "core",
-        "features",
-        "shared"
-      ],
+      "modules": ["(hors racine)", "(racine)", "core", "features", "shared"],
       "lines": 1774,
       "legacy": []
     },
@@ -496,10 +465,7 @@
     "estimatedLines": 0,
     "points": 3,
     "size": "S",
-    "range": [
-      2,
-      6
-    ],
+    "range": [2, 6],
     "openUnknowns": {
       "high": "1"
     },
@@ -597,10 +563,7 @@
       "estimatedLines": 0,
       "points": 3,
       "size": "S",
-      "range": [
-        2,
-        6
-      ],
+      "range": [2, 6],
       "openUnknowns": {
         "high": "1"
       },
@@ -696,10 +659,7 @@
       "estimatedLines": 0,
       "points": 1,
       "size": "S",
-      "range": [
-        1,
-        2
-      ],
+      "range": [1, 2],
       "openUnknowns": {
         "high": "1"
       },

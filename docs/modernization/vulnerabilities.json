@@ -6,9 +6,7 @@
       "repository": "angular-realworld-example-app",
       "commit": "8e67bef",
       "github": "jeftes4ntos/angular-realworld-example-app",
-      "lockFiles": [
-        "package-lock.json"
-      ],
+      "lockFiles": ["package-lock.json"],
       "dependenciesChecked": 634,
       "skipped": [],
       "dependabot": "alertes désactivées sur ce dépôt",
@@ -39,9 +37,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "cross-spawn: Command injection on Windows when spawning batch files",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-67c8-pqhq-4rmx",
@@ -55,9 +51,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "piscina: Prototype-pollution gadget in ThreadPool.options allows RCE via execArgv / loadBalancer / env",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jqcg-44mw-7w3h",
@@ -71,9 +65,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-23hp-3jrh-7fpw",
@@ -87,9 +79,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Decompression/parse DoS via unlimited input",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-5gmw-xhrv-c9v3",
@@ -103,9 +93,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-85c8-ppgw-ccpr",
@@ -119,9 +107,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-p4f5-76q4-ffq7",
@@ -135,9 +121,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite: Network-exposed development server permits remote code execution",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-5xrq-8626-4rwp",
@@ -151,9 +135,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "When Vitest UI server is listening, arbitrary file can be read and executed",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-39pv-4j6c-2g6v",
@@ -167,9 +149,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/common: Weak 32-Bit Cache Key Hashing in `HttpTransferCache` Leading to Cross-Request Data Leakage and State Poisoning",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-58c5-g7wp-6w37",
@@ -183,9 +163,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular is Vulnerable to XSRF Token Leakage via Protocol-Relative URLs in Angular HTTP Client",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-q6f4-qqrg-jv6x",
@@ -199,9 +177,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/common: Information Leak via Default Caching of Credentialed Requests in HttpTransferCache",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jhpw-976m-542j",
@@ -215,9 +191,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Cache-Key Ambiguity in HttpTransferCache Leading to Cross-Request Response Reuse and State Poisoning",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-p3vc-36g9-x9gr",
@@ -231,9 +205,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/common: Denial of Service (DoS) via OOM in Number Formatting (digitsInfo)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-48r7-hpm6-gfxm",
@@ -247,9 +219,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/common: Denial of Service (DoS) via OOM in Date Formatting (formatDate)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-g93w-mfhg-p222",
@@ -263,9 +233,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular vulnerable to XSS in i18n attribute bindings",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jrmj-c5cx-3cw6",
@@ -279,9 +247,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jj27-h5hq-8x99",
@@ -295,9 +261,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular i18n: Cross-Site Scripting (XSS) via event-handler attributes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v4hv-rgfq-gp49",
@@ -311,9 +275,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular Stored XSS Vulnerability via SVG Animation, SVG URL and MathML Attributes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-g93w-mfhg-p222",
@@ -327,9 +289,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular vulnerable to XSS in i18n attribute bindings",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jrmj-c5cx-3cw6",
@@ -343,9 +303,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jj27-h5hq-8x99",
@@ -359,9 +317,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular i18n: Cross-Site Scripting (XSS) via event-handler attributes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-prjf-86w9-mfqv",
@@ -375,9 +331,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular i18n vulnerable to Cross-Site Scripting",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rgjc-h3x7-9mwg",
@@ -391,9 +345,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular Client Hydration DOM Clobbering & Response-Cache Poisoning",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-62vg-58rm-qff7",
@@ -407,9 +359,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/router: Denial of Service via Unmatched Empty-Path Outlet Route Matching in Server-Side Rendering (SSR)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-ff3f-86qr-9cv3",
@@ -423,9 +373,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular Server-Side Rendering (SSR): Denial of Service via Numeric URL Matrix Parameters",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-7h2j-956f-4vf2",
@@ -439,9 +387,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@isaacs/brace-expansion has Uncontrolled Resource Consumption",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-345p-7cg4-v4c7",
@@ -455,9 +401,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@modelcontextprotocol/sdk has cross-client data leak via shared server/transport instance reuse",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6qxp-vccf-f47h",
@@ -471,9 +415,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-46jr-4wx8-v453",
@@ -487,9 +429,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f897-62hf-6gxq",
@@ -503,9 +443,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON-RPC batch length",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-8r9q-7v3j-jr4g",
@@ -519,9 +457,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Anthropic's MCP TypeScript SDK has a ReDoS vulnerability",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w48q-cv73-mx4w",
@@ -535,9 +471,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-27r3-jxmh-p828",
@@ -551,9 +485,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-3jxr-9vmj-r5cp",
@@ -567,9 +499,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6j4f-fj2g-mc7p",
@@ -583,9 +513,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qhr7-859c-m2p7",
@@ -599,9 +527,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mh99-v99m-4gvg",
@@ -615,9 +541,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rgw5-rvv9-x895",
@@ -631,9 +555,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-73wf-gq98-2v4g",
@@ -647,9 +569,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-c83g-rgw3-j3cx",
@@ -663,9 +583,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w3gc-668g-rf8f",
@@ -679,9 +597,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-m6qr-m48x-3xhh",
@@ -695,9 +611,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-67qx-9g9r-35qr",
@@ -711,9 +625,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Nested feed items multiply media objects in getFeed()",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-42h4-gpjh-8xhf",
@@ -727,9 +639,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-7p8r-x3mc-p8w7",
@@ -743,9 +653,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to host confusion via backslash authority introducer",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-q3j6-qgpj-74h6",
@@ -759,9 +667,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to path traversal via percent-encoded dot segments",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-4c8g-83qw-93j6",
@@ -775,9 +681,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to host confusion via failed IDN canonicalization",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f65p-4m7j-42xc",
@@ -791,9 +695,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jqff-g426-hqxp",
@@ -807,9 +709,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to host confusion via percent-encoded scheme normalization",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qw65-cvwx-89v3",
@@ -823,9 +723,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to authority injection via an unvalidated port in serialize",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v39h-62p7-jpjc",
@@ -839,9 +737,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to host confusion via percent-encoded authority delimiters",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v2hh-gcrm-f6hx",
@@ -855,9 +751,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to host confusion via literal backslash authority delimiter",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rf6f-7fwh-wjgh",
@@ -871,9 +765,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Prototype Pollution via parse() in NodeJS flatted",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-25h7-pfq9-p65f",
@@ -887,9 +779,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-5j98-mcp5-4vw2",
@@ -903,9 +793,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "glob CLI: Command injection via -c/--cmd executes matches with shell:true",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f27v-pv5m-c5g6",
@@ -919,9 +807,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "http-cache-semantics: improperly matches Vary wildcard values",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-xvcm-6775-5m9r",
@@ -935,9 +821,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Immutable: Hash-collision algorithmic complexity denial of service in Immutable.Map/Set",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v56q-mh7h-f735",
@@ -951,9 +835,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Immutable.js `List` 32-bit trie overflow → unrecoverable DoS",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-wf6x-7x77-mvgw",
@@ -967,9 +849,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Immutable is vulnerable to Prototype Pollution",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mwp4-54f8-5fhr",
@@ -983,9 +863,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address: Address4 decodes leading-zero octets as decimal while resolvers decode them as octal, allowing SSRF and trust-boundary bypass",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-3ppc-4f35-3m26",
@@ -999,9 +877,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-23c5-xmqv-rm74",
@@ -1015,9 +891,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-7r86-cg39-jmmj",
@@ -1031,9 +905,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-28wg-ghj8-5hjv",
@@ -1047,9 +919,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "nanoid: non-secure generators can loop indefinitely with negative size",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-2v37-7h3g-55p8",
@@ -1063,9 +933,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "nanoid: custom generators can loop indefinitely when size is zero",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-xwg4-73v4-xw9w",
@@ -1079,9 +947,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "nanoid: Integer Overflow or Wraparound",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w4pp-8pjf-rmxw",
@@ -1095,9 +961,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "pacote is vulnerable to Denial of Service (DoS) via the addGitSha function",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-wp8c-jm64-5g84",
@@ -1111,9 +975,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "parse5: denial of service through incorrect low-surrogate pairing",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-j3q9-mxjg-w52f",
@@ -1127,9 +989,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "path-to-regexp vulnerable to Denial of Service via sequential optional groups",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-c2c7-rcm5-vvqj",
@@ -1143,9 +1003,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-x9g3-xrwr-cwfg",
@@ -1159,9 +1017,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "piscina: Prototype Pollution Gadget → RCE via inherited options.filename",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6g55-p6wh-862q",
@@ -1175,9 +1031,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-r28c-9q8g-f849",
@@ -1191,9 +1045,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mw96-cpmx-2vgc",
@@ -1207,9 +1059,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Rollup 4 has Arbitrary File Write via Path Traversal",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-52v5-jr5w-gjxr",
@@ -1223,9 +1073,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "sigstore's `certificateOIDs` verification constraints are silently dropped and never enforced",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-68fv-2mgg-jv7q",
@@ -1239,9 +1087,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-7c32-79xj-j3jp",
@@ -1255,9 +1101,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-83g3-92jg-28cx",
@@ -1271,9 +1115,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-34x7-hfp2-rc4v",
@@ -1287,9 +1129,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-5qxq-cgm8-6j7r",
@@ -1303,9 +1143,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-8qq5-rm4j-mr97",
@@ -1319,9 +1157,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-343g-5v7x-x325",
@@ -1335,9 +1171,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-9239-v992-p74f",
@@ -1351,9 +1185,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-ffhw-4r4q-5cwv",
@@ -1367,9 +1199,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-8x88-c5mf-7j5w",
@@ -1383,9 +1213,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-gvrf-jx37-rjv5",
@@ -1399,9 +1227,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-hqgx-p3r3-2cfg",
@@ -1415,9 +1241,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mhqm-9wj8-w7r4",
@@ -1431,9 +1255,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-9hmx-4f52-v64x",
@@ -1447,9 +1269,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-9ppj-qmqm-q256",
@@ -1463,9 +1283,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mpg7-vg3p-wc3m",
@@ -1479,9 +1297,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-r6q2-hw4h-h46w",
@@ -1495,9 +1311,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rgjp-p5j7-w36x",
@@ -1511,9 +1325,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-r292-9mhp-454m",
@@ -1527,9 +1339,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-ph3c-p786-j4rp",
@@ -1543,9 +1353,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-wpwg-r92p-fjjh",
@@ -1559,9 +1367,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qv2w-fc3h-pm27",
@@ -1575,9 +1381,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qffp-2rhf-9h96",
@@ -1591,9 +1395,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-xm6h-2993-3ch9",
@@ -1607,9 +1409,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-587h-7wmj-h5pm",
@@ -1623,9 +1423,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v2wj-q39q-566r",
@@ -1639,9 +1437,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite: `server.fs.deny` bypassed with queries",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-p9ff-h696-f583",
@@ -1655,9 +1451,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-37g9-w4hg-h9qr",
@@ -1671,9 +1465,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-96hv-2xvq-fx4p",
@@ -1687,9 +1479,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-mrhx-c7xc-m3w5",
@@ -1703,9 +1493,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Zod can exhaust memory while validating oversized constrained collections",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-p297-fm68-3q8c",
@@ -1719,9 +1507,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Information Leak via `HttpTransferCache` Bypass When Using `withRequestsMadeViaParent`",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jfgx-762w-99vr",
@@ -1735,9 +1521,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/common: XSRF Token Leakage via URL Parsing Discrepancy in Angular HTTP Client (Incomplete fix for CVE-2025-66035)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-58w9-8g37-x9v5",
@@ -1751,9 +1535,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/compiler: Two-Way Property Binding Sanitization Bypass (XSS)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f3m7-gqxr-g87x",
@@ -1767,9 +1549,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-hh8m-fm6v-7cvg",
@@ -1783,9 +1563,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f3m7-gqxr-g87x",
@@ -1799,9 +1577,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-hh8m-fm6v-7cvg",
@@ -1815,9 +1591,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-692r-grfm-v8x7",
@@ -1831,9 +1605,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@angular/core: Angular Template and Dynamic Component Namespace Bypass leading to Cross-Site Scripting (XSS)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6prh-2h8m-c8cw",
@@ -1847,9 +1619,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin redirects and re-sent custom headers and request bodies",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rvq5-wwqv-78pq",
@@ -1863,9 +1633,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "MCP TypeScript SDK: Server bearer authentication accepted tokens issued for another service",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-jfc7-64v2-mr8c",
@@ -1879,9 +1647,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@sigstore/core has DSSE payloadType type-binding failure",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qxg6-89mg-rqv8",
@@ -1895,9 +1661,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vitest: Code injection via unauthenticated manual mock registration",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-82fw-gwwq-j7x9",
@@ -1911,9 +1675,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-2g4f-4pwh-qvx6",
@@ -1927,9 +1689,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ajv has ReDoS when using `$data` option",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w5vr-8v7q-w6rv",
@@ -1943,9 +1703,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "baseline-browser-mapping process termination on invalid input causes denial of service",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-wqch-xfxh-vrr4",
@@ -1959,9 +1717,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "body-parser is vulnerable to denial of service when url encoding is used",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-q2hr-2g5m-vwhr",
@@ -1975,9 +1731,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f886-m6hf-6m8v",
@@ -1991,9 +1745,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-2xp8-p559-r942",
@@ -2007,9 +1759,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "css-what: Deeply nested selectors overflow the parser call stack",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-9j36-46c5-8qff",
@@ -2023,9 +1773,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-4x64-245j-54h4",
@@ -2039,9 +1787,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-5pwf-qwq7-cwxj",
@@ -2055,9 +1801,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-f3vc-4w2g-4762",
@@ -2071,9 +1815,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qx47-vpjg-465w",
@@ -2087,9 +1829,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-pvqx-4ghw-x6gp",
@@ -2103,9 +1843,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-hrr3-gc8f-f4qj",
@@ -2119,9 +1857,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w74x-v6f9-j3xg",
@@ -2135,9 +1871,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-px8p-9vwx-vf98",
@@ -2151,9 +1885,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-3g3m-2fjr-6pw4",
@@ -2167,9 +1899,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-j6r3-76f7-8jcv",
@@ -2183,9 +1913,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address: isInSubnet() and isHostInSubnet() compare addresses of different families as if they shared an address space, allowing an allowlist check to admit an address outside its range",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rxp7-6hxx-x8q5",
@@ -2199,9 +1927,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address: Address6 matches a zone identifier in quadratic time ahead of its length limit, allowing a single long string to stall the process",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rpw4-54j3-4h4q",
@@ -2215,9 +1941,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address: Address6.isLinkLocal() recognizes fe80::/64 rather than fe80::/10, allowing SSRF and trust-boundary bypass to on-link hosts",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-h3mg-xc3c-68pw",
@@ -2231,9 +1955,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address: Address6 builds a parse diagnostic proportional to the input with no length bound, allowing a single long string to stall or crash the process",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v2v4-37r5-5v8g",
@@ -2247,9 +1969,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ip-address has XSS in Address6 HTML-emitting methods",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-g3hv-75wg-m249",
@@ -2263,9 +1983,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "minimatch has potential denial of service via globparts amplification",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-c859-jr93-m5j4",
@@ -2279,9 +1997,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-27v5-c462-wpq7",
@@ -2295,9 +2011,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-3v7f-55p6-f55p",
@@ -2311,9 +2025,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-fxqj-rqcc-2cmp",
@@ -2327,9 +2039,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-qx2v-qp2m-jg93",
@@ -2343,9 +2053,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-q8mj-m7cp-5q26",
@@ -2359,9 +2067,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-4mjr-xmp4-gh2g",
@@ -2375,9 +2081,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6rw7-vpxm-498p",
@@ -2391,9 +2095,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-6pq8-jhm2-2vcw",
@@ -2407,9 +2109,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rfgr-cjwv-66j6",
@@ -2423,9 +2123,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-gvwx-54wh-qm9j",
@@ -2439,9 +2137,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w8wr-v893-vjvp",
@@ -2455,9 +2151,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: Process crash via PAX numeric path type confusion",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-p96f-8xj2-g85p",
@@ -2471,9 +2165,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-vmf3-w455-68vh",
@@ -2487,9 +2179,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-698v-4r3x-3vcv",
@@ -2503,9 +2193,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-4w7w-66w2-5vf9",
@@ -2519,9 +2207,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-r825-w8mm-5pxw",
@@ -2535,9 +2221,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-rq7h-c2jc-7f22",
@@ -2551,9 +2235,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-fx2h-pf6j-xcff",
@@ -2567,9 +2249,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "vite: `server.fs.deny` bypass on Windows alternate paths",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v6wh-96g9-6wx3",
@@ -2583,9 +2263,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-82fw-gwwq-j7x9",
@@ -2599,9 +2277,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-58qx-3vcg-4xpx",
@@ -2615,9 +2291,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "ws: Uninitialized memory disclosure",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-48c2-rrv3-qjmp",
@@ -2631,9 +2305,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-4x5r-pxfx-6jf8",
@@ -2647,9 +2319,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-v422-hmwv-36x6",
@@ -2663,9 +2333,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-333x-w4r6-6crp",
@@ -2679,9 +2347,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-xhq7-xmqj-769h",
@@ -2695,9 +2361,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "fast-uri vulnerable to improper path equivalence in relative reference normalization",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-w7fw-mjwx-w883",
@@ -2711,9 +2375,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "qs's arrayLimit bypass in comma parsing allows denial of service",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         },
         {
           "id": "GHSA-9jrq-w75r-8gcw",
@@ -2727,9 +2389,7 @@
           "file": "package-lock.json",
           "inferredVersion": false,
           "summary": "Vite: Cross origin script execution through Vite custom middleware",
-          "sources": [
-            "osv"
-          ]
+          "sources": ["osv"]
         }
       ]
     }
