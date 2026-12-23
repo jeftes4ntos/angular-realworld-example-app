@@ -18,16 +18,20 @@
       "language": "typescript",
       "target": "Angular 22, Node 24",
       "scope": { "size": "S", "points": 3 },
-      "estimateWithoutAi": { "personDays": 2, "range": [1, 4], "basis": "ng update, 28 arquivos tocados, correções de dependências e revalidação com Vitest e e2e" },
+      "estimateWithoutAi": {
+        "personDays": 2,
+        "range": [1, 4],
+        "basis": "ng update, 28 arquivos tocados, correções de dependências e revalidação com Vitest e e2e"
+      },
       "dependsOn": [],
       "blockedBy": [],
       "runner": "gologic-modernization",
       "optional": false,
-      "note": null,
-      "status": "todo",
-      "startedAt": null,
-      "finishedAt": null,
-      "report": null
+      "note": "e2e: 21 falhas idênticas antes e depois (API pública); ver relatório",
+      "status": "done",
+      "startedAt": "2026-12-23T12:08:49-05:00",
+      "finishedAt": "2026-12-23T15:12:00-05:00",
+      "report": "docs/modernization/steps/1-report.md"
     },
     {
       "id": 2,
@@ -36,7 +40,11 @@
       "language": "typescript",
       "target": "Imagem Docker servindo os estáticos",
       "scope": { "size": "S", "points": 1 },
-      "estimateWithoutAi": { "personDays": 1, "range": [0.5, 2], "basis": "Dockerfile, nginx.conf com fallback SPA, .dockerignore, teste local da imagem" },
+      "estimateWithoutAi": {
+        "personDays": 1,
+        "range": [0.5, 2],
+        "basis": "Dockerfile, nginx.conf com fallback SPA, .dockerignore, teste local da imagem"
+      },
       "dependsOn": [1],
       "blockedBy": ["Plataforma alvo do Docker (registry, ambientes) desconhecida"],
       "runner": "gologic-modernization",
