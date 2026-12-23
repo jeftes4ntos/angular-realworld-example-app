@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "application": "Conduit (angular-realworld-example-app)",
+  "brief": "docs/modernization/brief.md",
+  "commit": "8e67bef",
+  "reference": null,
+  "globalScope": null,
+  "decision": {
+    "recommended": "replatform",
+    "chosen": "replatform",
+    "reason": null
+  },
+  "steps": [
+    {
+      "id": 1,
+      "title": "Angular 22, Node 24 e correções de dependências",
+      "strategy": "replatform",
+      "language": "typescript",
+      "target": "Angular 22, Node 24",
+      "scope": { "size": "S", "points": 3 },
+      "estimateWithoutAi": { "personDays": 2, "range": [1, 4], "basis": "ng update, 28 arquivos tocados, correções de dependências e revalidação com Vitest e e2e" },
+      "dependsOn": [],
+      "blockedBy": [],
+      "runner": "gologic-modernization",
+      "optional": false,
+      "note": null,
+      "status": "todo",
+      "startedAt": null,
+      "finishedAt": null,
+      "report": null
+    },
+    {
+      "id": 2,
+      "title": "Conteneurizar (Docker multi-stage + nginx)",
+      "strategy": "rehost",
+      "language": "typescript",
+      "target": "Imagem Docker servindo os estáticos",
+      "scope": { "size": "S", "points": 1 },
+      "estimateWithoutAi": { "personDays": 1, "range": [0.5, 2], "basis": "Dockerfile, nginx.conf com fallback SPA, .dockerignore, teste local da imagem" },
+      "dependsOn": [1],
+      "blockedBy": ["Plataforma alvo do Docker (registry, ambientes) desconhecida"],
+      "runner": "gologic-modernization",
+      "optional": false,
+      "note": "em obras: conteneurização, plataforma alvo a definir",
+      "status": "todo",
+      "startedAt": null,
+      "finishedAt": null,
+      "report": null
+    }
+  ]
+}

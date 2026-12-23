@@ -1,0 +1,2750 @@
+{
+  "measuredBy": "gologic-modernization-intake/scripts/scan.mjs",
+  "online": true,
+  "repositories": [
+    {
+      "repository": "angular-realworld-example-app",
+      "commit": "8e67bef",
+      "github": "jeftes4ntos/angular-realworld-example-app",
+      "lockFiles": [
+        "package-lock.json"
+      ],
+      "dependenciesChecked": 634,
+      "skipped": [],
+      "dependabot": "alertes désactivées sur ce dépôt",
+      "counts": {
+        "CRITICAL": 8,
+        "HIGH": 97,
+        "MODERATE": 58,
+        "LOW": 6,
+        "UNKNOWN": 0
+      },
+      "runtimeCounts": {
+        "CRITICAL": 0,
+        "HIGH": 34,
+        "MODERATE": 15,
+        "LOW": 2,
+        "UNKNOWN": 0
+      },
+      "vulnerabilities": [
+        {
+          "id": "GHSA-ghv9-86vm-4v8m",
+          "cve": "CVE-2026-137199",
+          "severity": "CRITICAL",
+          "package": "cross-spawn",
+          "ecosystem": "npm",
+          "version": "7.0.6",
+          "fixedIn": "7.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "cross-spawn: Command injection on Windows when spawning batch files",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-67c8-pqhq-4rmx",
+          "cve": "CVE-2026-102992",
+          "severity": "CRITICAL",
+          "package": "piscina",
+          "ecosystem": "npm",
+          "version": "5.1.3",
+          "fixedIn": "5.3.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "piscina: Prototype-pollution gadget in ThreadPool.options allows RCE via execArgv / loadBalancer / env",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jqcg-44mw-7w3h",
+          "cve": "CVE-2026-90711",
+          "severity": "CRITICAL",
+          "package": "proxy-addr",
+          "ecosystem": "npm",
+          "version": "2.0.7",
+          "fixedIn": "2.0.8",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "proxy-addr vulnerable to IP spoofing via IPv4-mapped IPv6 trust subnet",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-23hp-3jrh-7fpw",
+          "cve": "CVE-2026-59873",
+          "severity": "CRITICAL",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.19",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Decompression/parse DoS via unlimited input",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-5gmw-xhrv-c9v3",
+          "cve": "CVE-2026-104848",
+          "severity": "CRITICAL",
+          "package": "tinypool",
+          "ecosystem": "npm",
+          "version": "1.1.1",
+          "fixedIn": "2.1.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Tinypool: Prototype Pollution gadget in worker options leads to Remote Code Execution",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-85c8-ppgw-ccpr",
+          "cve": "CVE-2026-104849",
+          "severity": "CRITICAL",
+          "package": "tinypool",
+          "ecosystem": "npm",
+          "version": "1.1.1",
+          "fixedIn": "2.1.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Tinypool: Prototype Pollution Gadget to RCE in run() options",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-p4f5-76q4-ffq7",
+          "cve": "CVE-2026-140097",
+          "severity": "CRITICAL",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.8",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite: Network-exposed development server permits remote code execution",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-5xrq-8626-4rwp",
+          "cve": "CVE-2026-47429",
+          "severity": "CRITICAL",
+          "package": "vitest",
+          "ecosystem": "npm",
+          "version": "3.2.4",
+          "fixedIn": "3.2.6",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "When Vitest UI server is listening, arbitrary file can be read and executed",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-39pv-4j6c-2g6v",
+          "cve": "CVE-2026-54266",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.25",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/common: Weak 32-Bit Cache Key Hashing in `HttpTransferCache` Leading to Cross-Request Data Leakage and State Poisoning",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-58c5-g7wp-6w37",
+          "cve": "CVE-2025-66035",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.14",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular is Vulnerable to XSRF Token Leakage via Protocol-Relative URLs in Angular HTTP Client",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-q6f4-qqrg-jv6x",
+          "cve": "CVE-2026-50170",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.22",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/common: Information Leak via Default Caching of Credentialed Requests in HttpTransferCache",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jhpw-976m-542j",
+          "cve": "CVE-2026-68945",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.27",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Cache-Key Ambiguity in HttpTransferCache Leading to Cross-Request Response Reuse and State Poisoning",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-p3vc-36g9-x9gr",
+          "cve": "CVE-2026-50171",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.22",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/common: Denial of Service (DoS) via OOM in Number Formatting (digitsInfo)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-48r7-hpm6-gfxm",
+          "cve": "CVE-2026-54268",
+          "severity": "HIGH",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.25",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/common: Denial of Service (DoS) via OOM in Date Formatting (formatDate)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-g93w-mfhg-p222",
+          "cve": "CVE-2026-32635",
+          "severity": "HIGH",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.18",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular vulnerable to XSS in i18n attribute bindings",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jrmj-c5cx-3cw6",
+          "cve": "CVE-2026-22610",
+          "severity": "HIGH",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.16",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jj27-h5hq-8x99",
+          "cve": "CVE-2026-69151",
+          "severity": "HIGH",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.27",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular i18n: Cross-Site Scripting (XSS) via event-handler attributes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v4hv-rgfq-gp49",
+          "cve": "CVE-2025-66412",
+          "severity": "HIGH",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.15",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular Stored XSS Vulnerability via SVG Animation, SVG URL and MathML Attributes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-g93w-mfhg-p222",
+          "cve": "CVE-2026-32635",
+          "severity": "HIGH",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.18",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular vulnerable to XSS in i18n attribute bindings",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jrmj-c5cx-3cw6",
+          "cve": "CVE-2026-22610",
+          "severity": "HIGH",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.16",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular has XSS Vulnerability via Unsanitized SVG Script Attributes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jj27-h5hq-8x99",
+          "cve": "CVE-2026-69151",
+          "severity": "HIGH",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.27",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular i18n: Cross-Site Scripting (XSS) via event-handler attributes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-prjf-86w9-mfqv",
+          "cve": "CVE-2026-27970",
+          "severity": "HIGH",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.17",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular i18n vulnerable to Cross-Site Scripting",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rgjc-h3x7-9mwg",
+          "cve": "CVE-2026-54267",
+          "severity": "HIGH",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.25",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular Client Hydration DOM Clobbering & Response-Cache Poisoning",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-62vg-58rm-qff7",
+          "cve": "CVE-2026-111752",
+          "severity": "HIGH",
+          "package": "@angular/router",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.33",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/router: Denial of Service via Unmatched Empty-Path Outlet Route Matching in Server-Side Rendering (SSR)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-ff3f-86qr-9cv3",
+          "cve": "CVE-2026-101896",
+          "severity": "HIGH",
+          "package": "@angular/router",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.32",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular Server-Side Rendering (SSR): Denial of Service via Numeric URL Matrix Parameters",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-7h2j-956f-4vf2",
+          "cve": "CVE-2026-25547",
+          "severity": "HIGH",
+          "package": "@isaacs/brace-expansion",
+          "ecosystem": "npm",
+          "version": "5.0.0",
+          "fixedIn": "5.0.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@isaacs/brace-expansion has Uncontrolled Resource Consumption",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-345p-7cg4-v4c7",
+          "cve": "CVE-2026-25536",
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.26.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@modelcontextprotocol/sdk has cross-client data leak via shared server/transport instance reuse",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6qxp-vccf-f47h",
+          "cve": "CVE-2026-104850",
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.31.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "MCP TypeScript SDK: OAuth client could send credentials to an authorization server chosen by the MCP server",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-46jr-4wx8-v453",
+          "cve": "CVE-2026-111768",
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.32.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "MCP TypeScript SDK: One HTTP request within the default size limit could exhaust server memory during validation",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f897-62hf-6gxq",
+          "cve": null,
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.30.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "MCP TypeScript SDK: HTTP server transports and handlers did not limit request body size or JSON-RPC batch length",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-8r9q-7v3j-jr4g",
+          "cve": "CVE-2026-0621",
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.25.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Anthropic's MCP TypeScript SDK has a ReDoS vulnerability",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w48q-cv73-mx4w",
+          "cve": "CVE-2025-66414",
+          "severity": "HIGH",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.24.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Model Context Protocol (MCP) TypeScript SDK does not enable DNS rebinding protection by default",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-27r3-jxmh-p828",
+          "cve": "CVE-2026-111181",
+          "severity": "HIGH",
+          "package": "body-parser",
+          "ecosystem": "npm",
+          "version": "2.2.0",
+          "fixedIn": "2.4.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "body-parser vulnerable to Denial of Service via trailing bytes after a compressed request body",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-3jxr-9vmj-r5cp",
+          "cve": "CVE-2026-13149",
+          "severity": "HIGH",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.2",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: DoS via exponential-time expansion of consecutive non-expanding {} groups",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6j4f-fj2g-mc7p",
+          "cve": "CVE-2026-102276",
+          "severity": "HIGH",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.5",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: DoS via uncontrolled recursion in parseCommaParts causing stack exhaustion",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qhr7-859c-m2p7",
+          "cve": "CVE-2026-102278",
+          "severity": "HIGH",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.6",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: DoS via uncontrolled recursion on nested brace groups causing stack exhaustion",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mh99-v99m-4gvg",
+          "cve": "CVE-2026-14257",
+          "severity": "HIGH",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.3",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: DoS via unbounded expansion length causing an out-of-memory process crash",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rgw5-rvv9-x895",
+          "cve": "CVE-2026-69152",
+          "severity": "HIGH",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.4",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: DoS via unbounded intermediate arrays, bypassing the CVE-2026-14257 mitigation",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-73wf-gq98-2v4g",
+          "cve": "CVE-2026-73088",
+          "severity": "HIGH",
+          "package": "browserslist",
+          "ecosystem": "npm",
+          "version": "4.27.0",
+          "fixedIn": "4.28.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Browserslist: Uncaught crash / prototype write via untrusted browserslist-stats.json custom stats (normalizeStats)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-c83g-rgw3-j3cx",
+          "cve": "CVE-2026-73089",
+          "severity": "HIGH",
+          "package": "browserslist",
+          "ecosystem": "npm",
+          "version": "4.27.0",
+          "fixedIn": "4.28.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Browserslist: Unbounded memory growth (no cache eviction) via distinct query results, leading to eventual OOM",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w3gc-668g-rf8f",
+          "cve": "CVE-2026-137197",
+          "severity": "HIGH",
+          "package": "cross-spawn",
+          "ecosystem": "npm",
+          "version": "7.0.6",
+          "fixedIn": "7.1.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "cross-spawn: Command injection on Windows when the command is not a plain program name or path",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-m6qr-m48x-3xhh",
+          "cve": "CVE-2026-137198",
+          "severity": "HIGH",
+          "package": "cross-spawn",
+          "ecosystem": "npm",
+          "version": "7.0.6",
+          "fixedIn": "7.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "cross-spawn: Argument injection on Windows via backslashes before a double quote",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-67qx-9g9r-35qr",
+          "cve": "CVE-2026-145164",
+          "severity": "HIGH",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Nested feed items multiply media objects in getFeed()",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-42h4-gpjh-8xhf",
+          "cve": "CVE-2026-145165",
+          "severity": "HIGH",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Many nodes from deeply nested or wide documents cause excessive CPU use in removeSubsets()",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-7p8r-x3mc-p8w7",
+          "cve": "CVE-2026-18446",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.5",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to host confusion via backslash authority introducer",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-q3j6-qgpj-74h6",
+          "cve": "CVE-2026-6321",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.1",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to path traversal via percent-encoded dot segments",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-4c8g-83qw-93j6",
+          "cve": "CVE-2026-13676",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.3",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to host confusion via failed IDN canonicalization",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f65p-4m7j-42xc",
+          "cve": "CVE-2026-75975",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.6",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to server-side request forgery via malformed IPv6 normalization",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jqff-g426-hqxp",
+          "cve": "CVE-2026-76172",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.6",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to host confusion via percent-encoded scheme normalization",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qw65-cvwx-89v3",
+          "cve": "CVE-2026-84292",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.7",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to authority injection via an unvalidated port in serialize",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v39h-62p7-jpjc",
+          "cve": "CVE-2026-6322",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.2",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to host confusion via percent-encoded authority delimiters",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v2hh-gcrm-f6hx",
+          "cve": "CVE-2026-16221",
+          "severity": "HIGH",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.4",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to host confusion via literal backslash authority delimiter",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rf6f-7fwh-wjgh",
+          "cve": "CVE-2026-33228",
+          "severity": "HIGH",
+          "package": "flatted",
+          "ecosystem": "npm",
+          "version": "3.3.3",
+          "fixedIn": "3.4.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Prototype Pollution via parse() in NodeJS flatted",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-25h7-pfq9-p65f",
+          "cve": "CVE-2026-32141",
+          "severity": "HIGH",
+          "package": "flatted",
+          "ecosystem": "npm",
+          "version": "3.3.3",
+          "fixedIn": "3.4.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "flatted vulnerable to unbounded recursion DoS in parse() revive phase",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-5j98-mcp5-4vw2",
+          "cve": "CVE-2025-64756",
+          "severity": "HIGH",
+          "package": "glob",
+          "ecosystem": "npm",
+          "version": "10.4.5",
+          "fixedIn": "10.5.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "glob CLI: Command injection via -c/--cmd executes matches with shell:true",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f27v-pv5m-c5g6",
+          "cve": "CVE-2026-93750",
+          "severity": "HIGH",
+          "package": "http-cache-semantics",
+          "ecosystem": "npm",
+          "version": "4.2.0",
+          "fixedIn": "4.3.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "http-cache-semantics: improperly matches Vary wildcard values",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-xvcm-6775-5m9r",
+          "cve": "CVE-2026-59880",
+          "severity": "HIGH",
+          "package": "immutable",
+          "ecosystem": "npm",
+          "version": "5.1.4",
+          "fixedIn": "5.1.8",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Immutable: Hash-collision algorithmic complexity denial of service in Immutable.Map/Set",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v56q-mh7h-f735",
+          "cve": "CVE-2026-59879",
+          "severity": "HIGH",
+          "package": "immutable",
+          "ecosystem": "npm",
+          "version": "5.1.4",
+          "fixedIn": "5.1.8",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Immutable.js `List` 32-bit trie overflow → unrecoverable DoS",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-wf6x-7x77-mvgw",
+          "cve": "CVE-2026-29063",
+          "severity": "HIGH",
+          "package": "immutable",
+          "ecosystem": "npm",
+          "version": "5.1.4",
+          "fixedIn": "5.1.5",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Immutable is vulnerable to Prototype Pollution",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mwp4-54f8-5fhr",
+          "cve": "CVE-2026-69192",
+          "severity": "HIGH",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.3.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address: Address4 decodes leading-zero octets as decimal while resolvers decode them as octal, allowing SSRF and trust-boundary bypass",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-3ppc-4f35-3m26",
+          "cve": "CVE-2026-26996",
+          "severity": "HIGH",
+          "package": "minimatch",
+          "ecosystem": "npm",
+          "version": "9.0.5",
+          "fixedIn": "9.0.6",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "minimatch has a ReDoS via repeated wildcards with non-matching literal in pattern",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-23c5-xmqv-rm74",
+          "cve": "CVE-2026-27904",
+          "severity": "HIGH",
+          "package": "minimatch",
+          "ecosystem": "npm",
+          "version": "9.0.5",
+          "fixedIn": "9.0.7",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "minimatch ReDoS: nested *() extglobs generate catastrophically backtracking regular expressions",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-7r86-cg39-jmmj",
+          "cve": "CVE-2026-27903",
+          "severity": "HIGH",
+          "package": "minimatch",
+          "ecosystem": "npm",
+          "version": "9.0.5",
+          "fixedIn": "9.0.7",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "minimatch has ReDoS: matchOne() combinatorial backtracking via multiple non-adjacent GLOBSTAR segments",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-28wg-ghj8-5hjv",
+          "cve": "CVE-2026-67214",
+          "severity": "HIGH",
+          "package": "nanoid",
+          "ecosystem": "npm",
+          "version": "3.3.11",
+          "fixedIn": "3.3.16",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "nanoid: non-secure generators can loop indefinitely with negative size",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-2v37-7h3g-55p8",
+          "cve": "CVE-2026-67213",
+          "severity": "HIGH",
+          "package": "nanoid",
+          "ecosystem": "npm",
+          "version": "3.3.11",
+          "fixedIn": "3.3.18",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "nanoid: custom generators can loop indefinitely when size is zero",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-xwg4-73v4-xw9w",
+          "cve": "CVE-2026-73086",
+          "severity": "HIGH",
+          "package": "nanoid",
+          "ecosystem": "npm",
+          "version": "3.3.11",
+          "fixedIn": "3.3.12",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "nanoid: Integer Overflow or Wraparound",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w4pp-8pjf-rmxw",
+          "cve": "CVE-2026-9496",
+          "severity": "HIGH",
+          "package": "pacote",
+          "ecosystem": "npm",
+          "version": "21.0.0",
+          "fixedIn": "21.5.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "pacote is vulnerable to Denial of Service (DoS) via the addGitSha function",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-wp8c-jm64-5g84",
+          "cve": "CVE-2026-133245",
+          "severity": "HIGH",
+          "package": "parse5",
+          "ecosystem": "npm",
+          "version": "8.0.0",
+          "fixedIn": "8.1.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "parse5: denial of service through incorrect low-surrogate pairing",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-j3q9-mxjg-w52f",
+          "cve": "CVE-2026-4926",
+          "severity": "HIGH",
+          "package": "path-to-regexp",
+          "ecosystem": "npm",
+          "version": "8.3.0",
+          "fixedIn": "8.4.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "path-to-regexp vulnerable to Denial of Service via sequential optional groups",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-c2c7-rcm5-vvqj",
+          "cve": "CVE-2026-33671",
+          "severity": "HIGH",
+          "package": "picomatch",
+          "ecosystem": "npm",
+          "version": "2.3.1",
+          "fixedIn": "2.3.2",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Picomatch has a ReDoS vulnerability via extglob quantifiers",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-x9g3-xrwr-cwfg",
+          "cve": "CVE-2026-55388",
+          "severity": "HIGH",
+          "package": "piscina",
+          "ecosystem": "npm",
+          "version": "5.1.3",
+          "fixedIn": "5.2.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "piscina: Prototype Pollution Gadget → RCE via inherited options.filename",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6g55-p6wh-862q",
+          "cve": "CVE-2026-45623",
+          "severity": "HIGH",
+          "package": "postcss",
+          "ecosystem": "npm",
+          "version": "8.5.6",
+          "fixedIn": "8.5.12",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "PostCSS: Arbitrary file read and information disclosure via attacker-controlled sourceMappingURL in CSS comments",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-r28c-9q8g-f849",
+          "cve": "CVE-2026-73646",
+          "severity": "HIGH",
+          "package": "postcss",
+          "ecosystem": "npm",
+          "version": "8.5.6",
+          "fixedIn": "8.5.18",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "PostCSS: Path Traversal in Previous Source Map Auto-Loading (sourceMappingURL) leads to Arbitrary .map File Disclosure",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mw96-cpmx-2vgc",
+          "cve": "CVE-2026-27606",
+          "severity": "HIGH",
+          "package": "rollup",
+          "ecosystem": "npm",
+          "version": "4.52.3",
+          "fixedIn": "4.59.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Rollup 4 has Arbitrary File Write via Path Traversal",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-52v5-jr5w-gjxr",
+          "cve": "CVE-2026-48815",
+          "severity": "HIGH",
+          "package": "sigstore",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "4.1.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "sigstore's `certificateOIDs` verification constraints are silently dropped and never enforced",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-68fv-2mgg-jv7q",
+          "cve": "CVE-2026-93749",
+          "severity": "HIGH",
+          "package": "source-map-js",
+          "ecosystem": "npm",
+          "version": "1.2.1",
+          "fixedIn": "1.2.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "source-map-js allows event-loop denial of service through indexed source-map section offsets",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-7c32-79xj-j3jp",
+          "cve": "CVE-2026-140240",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: A small archive exhausts memory or CPU through path-reservation bookkeeping",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-83g3-92jg-28cx",
+          "cve": "CVE-2026-26960",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.8",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Arbitrary File Read/Write via Hardlink Target Escape Through Symlink Chain in node-tar Extraction",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-34x7-hfp2-rc4v",
+          "cve": "CVE-2026-24842",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar Vulnerable to Arbitrary File Creation/Overwrite via Hardlink Path Traversal",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-5qxq-cgm8-6j7r",
+          "cve": "CVE-2026-140119",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-8qq5-rm4j-mr97",
+          "cve": "CVE-2026-23745",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.3",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar is Vulnerable to Arbitrary File Overwrite and Symlink Poisoning via Insufficient Path Sanitization",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-343g-5v7x-x325",
+          "cve": "CVE-2026-140118",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-9239-v992-p74f",
+          "cve": "CVE-2026-140229",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-ffhw-4r4q-5cwv",
+          "cve": "CVE-2026-140239",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Global PAX extended header injects attacker-controlled linkpath into tar.Parser entries, bypassing strict-mode validation",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-8x88-c5mf-7j5w",
+          "cve": "CVE-2026-59874",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.18",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Negative tar entry size causes infinite loop in archive replace",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-gvrf-jx37-rjv5",
+          "cve": "CVE-2026-140247",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Symlink linkpath escape check is lexical: '..' after an in-archive symlink creates symlinks outside the extraction directory",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-hqgx-p3r3-2cfg",
+          "cve": "CVE-2026-140246",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: SymbolicLink extraction escapes the extraction directory on non-Windows hosts via a backslash separator differential",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mhqm-9wj8-w7r4",
+          "cve": "CVE-2026-140244",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Symlink containment bypass via nested symlink + '..' (lexical linkpath check)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-9hmx-4f52-v64x",
+          "cve": "CVE-2026-140231",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Decompression within the ratio limit is buffered in memory without backpressure, and zero-size entries queue without bound",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-9ppj-qmqm-q256",
+          "cve": "CVE-2026-31802",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.11",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar Symlink Path Traversal via Drive-Relative Linkpath",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mpg7-vg3p-wc3m",
+          "cve": "CVE-2026-140238",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Newline injection in PAX extended-header records enables entry-attribute forgery (path overwrite → npm postinstall RCE on Windows)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-r6q2-hw4h-h46w",
+          "cve": "CVE-2026-23950",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.4",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Race Condition in node-tar Path Reservations via Unicode Ligature Collisions on macOS APFS",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rgjp-p5j7-w36x",
+          "cve": "CVE-2026-140235",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar parses PAX extended headers by newline-splitting instead of length-delimiting, causing record dropping and forged-field injection",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-r292-9mhp-454m",
+          "cve": "CVE-2026-73566",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.21",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Uncontrolled recursion in mapHas/filesFilter allows uncatchable stack-overflow DoS via crafted long-path tar with member selection",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-ph3c-p786-j4rp",
+          "cve": "CVE-2026-140242",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.24",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Non-finite PAX size (Infinity) bypasses validation, causing extraction entry loss and an uncaught exception when re-packing",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-wpwg-r92p-fjjh",
+          "cve": "CVE-2026-140234",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Incomplete NUL-byte truncation in ustar, GNU, and PAX names causes name differentials and async crashes",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qv2w-fc3h-pm27",
+          "cve": "CVE-2026-140236",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Archive framing differential from PAX size still being applied to GNU/PAX meta entries via ReadEntry and related size/precedence inconsistencies",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qffp-2rhf-9h96",
+          "cve": "CVE-2026-29786",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.10",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "tar has Hardlink Path Traversal via Drive-Relative Linkpath",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-xm6h-2993-3ch9",
+          "cve": "CVE-2026-140230",
+          "severity": "HIGH",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar PathReservations.getDirs() quadratic memory amplification via unbounded symlink linkpath depth — uncatchable OOM process kill",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-587h-7wmj-h5pm",
+          "cve": "CVE-2026-112942",
+          "severity": "HIGH",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "launch-editor: `fs.existsSync()` existence check can be bypassed on Windows",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v2wj-q39q-566r",
+          "cve": "CVE-2026-39364",
+          "severity": "HIGH",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite: `server.fs.deny` bypassed with queries",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-p9ff-h696-f583",
+          "cve": "CVE-2026-39363",
+          "severity": "HIGH",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite Vulnerable to Arbitrary File Read via Vite Dev Server WebSocket",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-37g9-w4hg-h9qr",
+          "cve": "CVE-2026-140009",
+          "severity": "HIGH",
+          "package": "ws",
+          "ecosystem": "npm",
+          "version": "8.18.3",
+          "fixedIn": "8.23.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ws: Memory exhaustion DoS via unbounded automatic pong responses",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-96hv-2xvq-fx4p",
+          "cve": "CVE-2026-48779",
+          "severity": "HIGH",
+          "package": "ws",
+          "ecosystem": "npm",
+          "version": "8.18.3",
+          "fixedIn": "8.21.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ws: Memory exhaustion DoS from tiny fragments and data chunks",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-mrhx-c7xc-m3w5",
+          "cve": "CVE-2023-54404",
+          "severity": "HIGH",
+          "package": "zod",
+          "ecosystem": "npm",
+          "version": "3.25.76",
+          "fixedIn": "4.6.6",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Zod can exhaust memory while validating oversized constrained collections",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-p297-fm68-3q8c",
+          "cve": "CVE-2026-88059",
+          "severity": "MODERATE",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.28",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Information Leak via `HttpTransferCache` Bypass When Using `withRequestsMadeViaParent`",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jfgx-762w-99vr",
+          "cve": "CVE-2026-111753",
+          "severity": "MODERATE",
+          "package": "@angular/common",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.34",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/common: XSRF Token Leakage via URL Parsing Discrepancy in Angular HTTP Client (Incomplete fix for CVE-2025-66035)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-58w9-8g37-x9v5",
+          "cve": "CVE-2026-54265",
+          "severity": "MODERATE",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.25",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/compiler: Two-Way Property Binding Sanitization Bypass (XSS)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f3m7-gqxr-g87x",
+          "cve": "CVE-2026-50557",
+          "severity": "MODERATE",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.22",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-hh8m-fm6v-7cvg",
+          "cve": "CVE-2026-88057",
+          "severity": "MODERATE",
+          "package": "@angular/compiler",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.28",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f3m7-gqxr-g87x",
+          "cve": "CVE-2026-50557",
+          "severity": "MODERATE",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.22",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Template and Attribute Namespace Sanitization Bypass (XSS)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-hh8m-fm6v-7cvg",
+          "cve": "CVE-2026-88057",
+          "severity": "MODERATE",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.28",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Angular: Sanitization bypass via directive host bindings on concrete host elements in @angular/core and @angular/compiler",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-692r-grfm-v8x7",
+          "cve": "CVE-2026-52725",
+          "severity": "MODERATE",
+          "package": "@angular/core",
+          "ecosystem": "npm",
+          "version": "20.3.9",
+          "fixedIn": "20.3.22",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@angular/core: Angular Template and Dynamic Component Namespace Bypass leading to Cross-Site Scripting (XSS)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6prh-2h8m-c8cw",
+          "cve": "CVE-2026-111769",
+          "severity": "MODERATE",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.32.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "MCP TypeScript client SDK: HTTP client transports and OAuth requests followed cross-origin redirects and re-sent custom headers and request bodies",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rvq5-wwqv-78pq",
+          "cve": "CVE-2026-111771",
+          "severity": "MODERATE",
+          "package": "@modelcontextprotocol/sdk",
+          "ecosystem": "npm",
+          "version": "1.17.3",
+          "fixedIn": "1.32.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "MCP TypeScript SDK: Server bearer authentication accepted tokens issued for another service",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-jfc7-64v2-mr8c",
+          "cve": "CVE-2026-48758",
+          "severity": "MODERATE",
+          "package": "@sigstore/core",
+          "ecosystem": "npm",
+          "version": "2.0.0",
+          "fixedIn": "3.2.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@sigstore/core has DSSE payloadType type-binding failure",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qxg6-89mg-rqv8",
+          "cve": "CVE-2026-112949",
+          "severity": "MODERATE",
+          "package": "@vitest/mocker",
+          "ecosystem": "npm",
+          "version": "3.2.4",
+          "fixedIn": "4.1.12",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vitest: Code injection via unauthenticated manual mock registration",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-82fw-gwwq-j7x9",
+          "cve": "CVE-2026-84373",
+          "severity": "MODERATE",
+          "package": "@vitest/mocker",
+          "ecosystem": "npm",
+          "version": "3.2.4",
+          "fixedIn": "4.1.11",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-2g4f-4pwh-qvx6",
+          "cve": "CVE-2025-69873",
+          "severity": "MODERATE",
+          "package": "ajv",
+          "ecosystem": "npm",
+          "version": "6.12.6",
+          "fixedIn": "6.14.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ajv has ReDoS when using `$data` option",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w5vr-8v7q-w6rv",
+          "cve": "CVE-2026-45819",
+          "severity": "MODERATE",
+          "package": "baseline-browser-mapping",
+          "ecosystem": "npm",
+          "version": "2.8.25",
+          "fixedIn": "2.11.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "baseline-browser-mapping process termination on invalid input causes denial of service",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-wqch-xfxh-vrr4",
+          "cve": "CVE-2025-13466",
+          "severity": "MODERATE",
+          "package": "body-parser",
+          "ecosystem": "npm",
+          "version": "2.2.0",
+          "fixedIn": "2.2.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "body-parser is vulnerable to denial of service when url encoding is used",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-q2hr-2g5m-vwhr",
+          "cve": "CVE-2026-102277",
+          "severity": "MODERATE",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.1.7",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: Quadratic-time expansion of the `{a},b}` rewrite causes CPU denial of service",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f886-m6hf-6m8v",
+          "cve": "CVE-2026-33750",
+          "severity": "MODERATE",
+          "package": "brace-expansion",
+          "ecosystem": "npm",
+          "version": "2.0.2",
+          "fixedIn": "2.0.3",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "brace-expansion: Zero-step sequence causes process hang and memory exhaustion",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-2xp8-p559-r942",
+          "cve": "CVE-2026-141400",
+          "severity": "MODERATE",
+          "package": "css-what",
+          "ecosystem": "npm",
+          "version": "7.0.0",
+          "fixedIn": "8.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "css-what: Deeply nested selectors overflow the parser call stack",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-9j36-46c5-8qff",
+          "cve": "CVE-2026-141399",
+          "severity": "MODERATE",
+          "package": "css-what",
+          "ecosystem": "npm",
+          "version": "7.0.0",
+          "fixedIn": "8.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-4x64-245j-54h4",
+          "cve": "CVE-2026-141401",
+          "severity": "MODERATE",
+          "package": "css-what",
+          "ecosystem": "npm",
+          "version": "7.0.0",
+          "fixedIn": "8.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-5pwf-qwq7-cwxj",
+          "cve": "CVE-2026-145166",
+          "severity": "MODERATE",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Deeply nested documents overflow the call stack in findOne(), existsOne() and getElementById()",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-f3vc-4w2g-4762",
+          "cve": "CVE-2026-145167",
+          "severity": "MODERATE",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Deeply nested documents overflow the call stack during text extraction",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qx47-vpjg-465w",
+          "cve": "CVE-2026-145168",
+          "severity": "MODERATE",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Deeply nested documents make find() and findAll() take quadratic time",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-pvqx-4ghw-x6gp",
+          "cve": "CVE-2026-145158",
+          "severity": "MODERATE",
+          "package": "domutils",
+          "ecosystem": "npm",
+          "version": "3.2.2",
+          "fixedIn": "4.1.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "domutils: Comparing the positions of deeply nested nodes takes quadratic time",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-hrr3-gc8f-f4qj",
+          "cve": "CVE-2026-86472",
+          "severity": "MODERATE",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.8",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to inconsistent host case normalization via percent-encoded octets",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w74x-v6f9-j3xg",
+          "cve": "CVE-2026-110306",
+          "severity": "MODERATE",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.9",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to URI scheme spoofing via percent-encoded scheme decoding",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-px8p-9vwx-vf98",
+          "cve": "CVE-2026-45820",
+          "severity": "MODERATE",
+          "package": "fflate",
+          "ecosystem": "npm",
+          "version": "0.8.2",
+          "fixedIn": "0.8.3",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fflate unzipSync can enter an infinite loop when parsing malformed ZIP64 archives",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-3g3m-2fjr-6pw4",
+          "cve": "CVE-2026-118773",
+          "severity": "MODERATE",
+          "package": "glob",
+          "ecosystem": "npm",
+          "version": "10.4.5",
+          "fixedIn": "13.0.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Glob: AbortSignal cancellation bypass allows post-timeout filesystem traversal",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-j6r3-76f7-8jcv",
+          "cve": "CVE-2026-101912",
+          "severity": "MODERATE",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.7.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address: isInSubnet() and isHostInSubnet() compare addresses of different families as if they shared an address space, allowing an allowlist check to admit an address outside its range",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rxp7-6hxx-x8q5",
+          "cve": "CVE-2026-111997",
+          "severity": "MODERATE",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.7.4",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address: Address6 matches a zone identifier in quadratic time ahead of its length limit, allowing a single long string to stall the process",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rpw4-54j3-4h4q",
+          "cve": "CVE-2026-101913",
+          "severity": "MODERATE",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.5.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address: Address6.isLinkLocal() recognizes fe80::/64 rather than fe80::/10, allowing SSRF and trust-boundary bypass to on-link hosts",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-h3mg-xc3c-68pw",
+          "cve": "CVE-2026-101911",
+          "severity": "MODERATE",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.7.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address: Address6 builds a parse diagnostic proportional to the input with no length bound, allowing a single long string to stall or crash the process",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v2v4-37r5-5v8g",
+          "cve": "CVE-2026-42338",
+          "severity": "MODERATE",
+          "package": "ip-address",
+          "ecosystem": "npm",
+          "version": "10.0.1",
+          "fixedIn": "10.1.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ip-address has XSS in Address6 HTML-emitting methods",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-g3hv-75wg-m249",
+          "cve": "CVE-2026-118764",
+          "severity": "MODERATE",
+          "package": "minimatch",
+          "ecosystem": "npm",
+          "version": "9.0.5",
+          "fixedIn": "11.0.1",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "minimatch has potential denial of service via globparts amplification",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-c859-jr93-m5j4",
+          "cve": "CVE-2026-140006",
+          "severity": "MODERATE",
+          "package": "minimatch",
+          "ecosystem": "npm",
+          "version": "9.0.5",
+          "fixedIn": "11.0.8",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "minimatch: minimatch.escape() output matches more or less than the literal input",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-27v5-c462-wpq7",
+          "cve": "CVE-2026-4923",
+          "severity": "MODERATE",
+          "package": "path-to-regexp",
+          "ecosystem": "npm",
+          "version": "8.3.0",
+          "fixedIn": "8.4.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "path-to-regexp vulnerable to Regular Expression Denial of Service via multiple wildcards",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-3v7f-55p6-f55p",
+          "cve": "CVE-2026-33672",
+          "severity": "MODERATE",
+          "package": "picomatch",
+          "ecosystem": "npm",
+          "version": "2.3.1",
+          "fixedIn": "2.3.2",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Picomatch: Method Injection in POSIX Character Classes causes incorrect Glob Matching",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-fxqj-rqcc-2cmp",
+          "cve": "CVE-2026-69153",
+          "severity": "MODERATE",
+          "package": "postcss",
+          "ecosystem": "npm",
+          "version": "8.5.6",
+          "fixedIn": "8.5.23",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "PostCSS: incomplete fix of GHSA-6g55-p6wh-862q — attacker-controlled sourceMappingURL reads arbitrary .map files when `from` is unset",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-qx2v-qp2m-jg93",
+          "cve": "CVE-2026-41305",
+          "severity": "MODERATE",
+          "package": "postcss",
+          "ecosystem": "npm",
+          "version": "8.5.6",
+          "fixedIn": "8.5.10",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "PostCSS has XSS via Unescaped </style> in its CSS Stringify Output",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-q8mj-m7cp-5q26",
+          "cve": "CVE-2026-8723",
+          "severity": "MODERATE",
+          "package": "qs",
+          "ecosystem": "npm",
+          "version": "6.14.0",
+          "fixedIn": "6.15.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "qs has a remotely triggerable DoS: qs.stringify crashes with TypeError on null/undefined entries in comma-format arrays when encodeValuesOnly is set",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-4mjr-xmp4-gh2g",
+          "cve": "CVE-2026-82417",
+          "severity": "MODERATE",
+          "package": "qs",
+          "ecosystem": "npm",
+          "version": "6.14.0",
+          "fixedIn": "6.16.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "qs: Denial of Service via Attacker Controlled isBuffer",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6rw7-vpxm-498p",
+          "cve": "CVE-2025-15284",
+          "severity": "MODERATE",
+          "package": "qs",
+          "ecosystem": "npm",
+          "version": "6.14.0",
+          "fixedIn": "6.14.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "qs's arrayLimit bypass in its bracket notation allows DoS via memory exhaustion",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-6pq8-jhm2-2vcw",
+          "cve": "CVE-2026-110816",
+          "severity": "MODERATE",
+          "package": "qs",
+          "ecosystem": "npm",
+          "version": "6.14.0",
+          "fixedIn": "6.16.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "qs : qs.stringify with arrayFormat 'comma' throws an uncaught TypeError on array elements carrying a non-callable own toString (DoS)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rfgr-cjwv-66j6",
+          "cve": "CVE-2026-137201",
+          "severity": "MODERATE",
+          "package": "semver",
+          "ecosystem": "npm",
+          "version": "6.3.1",
+          "fixedIn": "6.3.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-semver has Regular Expression Denial of Service (ReDoS) in range parsing",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-gvwx-54wh-qm9j",
+          "cve": "CVE-2026-59875",
+          "severity": "MODERATE",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.17",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Uncaught Exception DoS via NUL byte in PAX path/linkpath records",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w8wr-v893-vjvp",
+          "cve": "CVE-2026-59871",
+          "severity": "MODERATE",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.18",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: Process crash via PAX numeric path type confusion",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-p96f-8xj2-g85p",
+          "cve": "CVE-2026-140237",
+          "severity": "MODERATE",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "8.0.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar: ReadEntry pending PAX size reapplication permits metadata-body file smuggling ",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-vmf3-w455-68vh",
+          "cve": "CVE-2026-53655",
+          "severity": "MODERATE",
+          "package": "tar",
+          "ecosystem": "npm",
+          "version": "7.5.2",
+          "fixedIn": "7.5.16",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "node-tar applies PAX size override to intermediary GNU long-name/long-link headers, causing tar parser interpretation differential (file smuggling)",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-698v-4r3x-3vcv",
+          "cve": "CVE-2026-112943",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "launch-editor: escapeCmdArgs() omits % escaping on Windows",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-4w7w-66w2-5vf9",
+          "cve": "CVE-2026-39365",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-r825-w8mm-5pxw",
+          "cve": "CVE-2026-112944",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "launch-editor: Editor CLI flag misinterpretation causing arbitrary command execution for some editors",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-rq7h-c2jc-7f22",
+          "cve": "CVE-2026-112946",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite: Files outside `server.fs.allow` could be served when project paths match system paths on non-Windows machine",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-fx2h-pf6j-xcff",
+          "cve": "CVE-2026-53571",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.5",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "vite: `server.fs.deny` bypass on Windows alternate paths",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v6wh-96g9-6wx3",
+          "cve": "CVE-2026-53632",
+          "severity": "MODERATE",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.5",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "launch-editor: NTLMv2 hash disclosure via UNC path handling on Windows",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-82fw-gwwq-j7x9",
+          "cve": "CVE-2026-84373",
+          "severity": "MODERATE",
+          "package": "vitest",
+          "ecosystem": "npm",
+          "version": "3.2.4",
+          "fixedIn": "4.1.11",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vitest: Path Traversal / Arbitrary File Read via @vitest/mocker Redirect Mock",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-58qx-3vcg-4xpx",
+          "cve": "CVE-2026-45736",
+          "severity": "MODERATE",
+          "package": "ws",
+          "ecosystem": "npm",
+          "version": "8.18.3",
+          "fixedIn": "8.20.1",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "ws: Uninitialized memory disclosure",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-48c2-rrv3-qjmp",
+          "cve": "CVE-2026-33532",
+          "severity": "MODERATE",
+          "package": "yaml",
+          "ecosystem": "npm",
+          "version": "2.8.1",
+          "fixedIn": "2.8.3",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "yaml is vulnerable to Stack Overflow via deeply nested YAML collections",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-4x5r-pxfx-6jf8",
+          "cve": "CVE-2026-49356",
+          "severity": "LOW",
+          "package": "@babel/core",
+          "ecosystem": "npm",
+          "version": "7.28.3",
+          "fixedIn": "7.29.6",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "@babel/core: Arbitrary File Read via sourceMappingURL Comment",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-v422-hmwv-36x6",
+          "cve": "CVE-2026-12590",
+          "severity": "LOW",
+          "package": "body-parser",
+          "ecosystem": "npm",
+          "version": "2.2.0",
+          "fixedIn": "2.3.0",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "body-parser vulnerable to denial of service when invalid limit value silently disables size enforcement",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-333x-w4r6-6crp",
+          "cve": "CVE-2026-110725",
+          "severity": "LOW",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.9",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to scheme injection via an unescaped first-segment colon in suffix references",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-xhq7-xmqj-769h",
+          "cve": "CVE-2026-110095",
+          "severity": "LOW",
+          "package": "fast-uri",
+          "ecosystem": "npm",
+          "version": "3.1.0",
+          "fixedIn": "3.1.9",
+          "scope": "runtime",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "fast-uri vulnerable to improper path equivalence in relative reference normalization",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-w7fw-mjwx-w883",
+          "cve": "CVE-2026-2391",
+          "severity": "LOW",
+          "package": "qs",
+          "ecosystem": "npm",
+          "version": "6.14.0",
+          "fixedIn": "6.14.2",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "qs's arrayLimit bypass in comma parsing allows denial of service",
+          "sources": [
+            "osv"
+          ]
+        },
+        {
+          "id": "GHSA-9jrq-w75r-8gcw",
+          "cve": "CVE-2026-112945",
+          "severity": "LOW",
+          "package": "vite",
+          "ecosystem": "npm",
+          "version": "7.1.11",
+          "fixedIn": "7.3.7",
+          "scope": "dev",
+          "file": "package-lock.json",
+          "inferredVersion": false,
+          "summary": "Vite: Cross origin script execution through Vite custom middleware",
+          "sources": [
+            "osv"
+          ]
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "CRITICAL": 8,
+    "HIGH": 97,
+    "MODERATE": 58,
+    "LOW": 6,
+    "UNKNOWN": 0
+  },
+  "installedTools": [],
+  "notes": [
+    "Known vulnerabilities of the dependencies only: no code analysis (SAST), no secrets, no container images.",
+    "Without a lock file, only direct dependencies with an exact version are checked; transitive dependencies are not.",
+    "Spring Boot starters without a version take the version of the Spring Boot plugin or parent (inferredVersion)."
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "measuredBy": "gologic-modernization-intake/scripts/compat.mjs",
+  "online": true,
+  "targets": {
+    "angular": "22",
+    "node": "24"
+  },
+  "repositories": [
+    {
+      "repository": "angular-realworld-example-app",
+      "commit": "8e67bef",
+      "springBoot": null,
+      "endOfSupport": [
+        {
+          "name": "Node.js",
+          "version": "20",
+          "file": ".github/workflows/lint.yml",
+          "product": "nodejs",
+          "cycle": "20",
+          "eol": "2026-04-30",
+          "latestCycle": "26",
+          "status": "eol",
+          "why": "fin de support le 2026-04-30"
+        },
+        {
+          "name": "Angular",
+          "version": "20.3.9",
+          "file": "build",
+          "product": "angular",
+          "cycle": "20",
+          "eol": "2026-11-28",
+          "latestCycle": "22",
+          "status": "eol",
+          "why": "fin de support le 2026-11-28"
+        }
+      ],
+      "counts": {
+        "replace": 0,
+        "major": 10,
+        "check": 0,
+        "update": 0,
+        "unknown": 0,
+        "compatible": 4
+      },
+      "dependencies": [
+        {
+          "ecosystem": "npm",
+          "name": "@angular/animations",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/animations",
+            "files": 0,
+            "example": null
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/common",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/common",
+            "files": 23,
+            "example": "src/app/app.config.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/compiler",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/compiler",
+            "files": 0,
+            "example": null
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/core",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/core",
+            "files": 36,
+            "example": "src/app/app.component.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/forms",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/forms",
+            "files": 4,
+            "example": "src/app/core/auth/auth.component.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/platform-browser",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/platform-browser",
+            "files": 2,
+            "example": "src/app/shared/pipes/markdown.pipe.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/platform-browser-dynamic",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/platform-browser-dynamic",
+            "files": 7,
+            "example": "src/app/core/auth/services/jwt.service.spec.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@angular/router",
+          "declared": "20.3.9",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.3.9",
+          "target": "22.x",
+          "why": "paquet de la plateforme angular",
+          "uses": {
+            "prefix": "@angular/router",
+            "files": 21,
+            "example": "src/app/app.component.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rx-angular/cdk",
+          "declared": "20.0.0",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.0.0",
+          "target": "22.0.0",
+          "why": "la version actuelle exige @angular/core ^20.0.0",
+          "uses": {
+            "prefix": "@rx-angular/cdk",
+            "files": 0,
+            "example": null
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "@rx-angular/template",
+          "declared": "20.0.0",
+          "file": "package.json",
+          "verdict": "major",
+          "current": "20.0.0",
+          "target": "22.0.0",
+          "why": "la version actuelle exige @angular/core ^20.0.0",
+          "uses": {
+            "prefix": "@rx-angular/template",
+            "files": 1,
+            "example": "src/app/features/article/pages/home/home.component.ts"
+          }
+        },
+        {
+          "ecosystem": "npm",
+          "name": "marked",
+          "declared": "^16.4.1",
+          "file": "package.json",
+          "verdict": "compatible",
+          "current": "16.4.1",
+          "latest": "18.4.4",
+          "uses": null
+        },
+        {
+          "ecosystem": "npm",
+          "name": "rxjs",
+          "declared": "^7.4.0",
+          "file": "package.json",
+          "verdict": "compatible",
+          "current": "7.4.0",
+          "latest": "7.8.2",
+          "uses": null
+        },
+        {
+          "ecosystem": "npm",
+          "name": "tslib",
+          "declared": "^2.3.0",
+          "file": "package.json",
+          "verdict": "compatible",
+          "current": "2.3.0",
+          "latest": "2.9.1",
+          "uses": null
+        },
+        {
+          "ecosystem": "npm",
+          "name": "zone.js",
+          "declared": "~0.15.1",
+          "file": "package.json",
+          "verdict": "compatible",
+          "current": "0.15.1",
+          "latest": "0.16.4",
+          "uses": null
+        }
+      ],
+      "upgradeApi": [
+        "@angular/common",
+        "@angular/core",
+        "@angular/forms",
+        "@angular/platform-browser",
+        "@angular/platform-browser-dynamic",
+        "@angular/router",
+        "@rx-angular/template"
+      ]
+    }
+  ],
+  "notes": [
+    "Direct runtime dependencies only (test and build-only dependencies are left out).",
+    "Maven: a library is incompatible with a Jakarta target when its dependency graph still needs Java EE (javax.*) artifacts, or Spring older than the target's Spring Framework; managed by the target Spring Boot BOM means compatible.",
+    "Gradle plugins (other than Spring Boot's): their versions on the Gradle Plugin Portal; a new major version is to check in its release notes.",
+    "npm: peerDependencies on the target framework (Angular, React, Vue) and engines.node. NuGet: target frameworks of the dependency groups. PyPI: requires_python.",
+    "A verdict says whether a version exists and runs on the target, not that the API is unchanged: a new major version has its own breaking changes."
+  ]
+}

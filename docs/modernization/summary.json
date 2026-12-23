@@ -1,0 +1,33 @@
+{
+  "application": "Conduit",
+  "date": "23 de dezembro de 2026",
+  "commit": "8e67bef",
+  "type": "O Angular sobe da versão 20 para a 22 e o Node de 20 para 24, depois a aplicação ganha uma imagem Docker. Não há reescrita: o comportamento não muda.",
+  "scope": { "excludes": "Não conta: ajustes de CI e documentação; a API externa está fora do escopo." },
+  "security": {
+    "critical": 8,
+    "high": 97,
+    "medium": 58,
+    "low": 6,
+    "line": "34 avisos altos em dependências de execução, incluindo Angular 20.3.9. Angular 20 e Node 20 estão fora de suporte.",
+    "note": "OSV.dev no commit 8e67bef; Dependabot desativado no repositório."
+  },
+  "today": {
+    "title": "Angular 20, Node 20",
+    "facts": ["Framework e runtime fora de suporte", "Nenhuma descrição de implantação no repositório"]
+  },
+  "target": {
+    "title": "Angular 22, Node 24, Docker",
+    "facts": ["Dependências em versões suportadas", "Imagem Docker reproduzível"]
+  },
+  "steps": {
+    "1": "Atualiza o Angular, o Node e as dependências com falhas conhecidas; validada pelos testes existentes.",
+    "2": "Entrega a imagem Docker da aplicação; depende da etapa 1 e da definição da plataforma alvo."
+  },
+  "risks": [
+    { "title": "Falhas de segurança altas em componentes que rodam no navegador dos usuários", "fact": "34 avisos altos em dependências de execução, incluindo Angular 20.3.9 (OSV.dev)." },
+    { "title": "Sem correções oficiais do framework", "fact": "Angular 20 saiu de suporte em 2026-11-28; Node 20 em 2026-04-30." },
+    { "title": "Ambiente de produção não reproduzível", "fact": "Nenhum Dockerfile, IaC ou pipeline de implantação no repositório." },
+    { "title": "A diferença de versões cresce a cada lançamento", "fact": "A versão mais recente do Angular já é a 22, duas majors à frente da usada." }
+  ]
+}

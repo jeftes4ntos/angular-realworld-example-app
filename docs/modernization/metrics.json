@@ -1,0 +1,713 @@
+{
+  "repository": "angular-realworld-example-app",
+  "commit": "8e67bef",
+  "measuredBy": "gologic-modernization-intake/scripts/measure.mjs",
+  "sourceRoot": "src/app",
+  "totals": {
+    "trackedFiles": 100,
+    "sourceFiles": 54,
+    "sourceLines": 1774,
+    "testFiles": 16,
+    "testLines": 2542,
+    "languages": {
+      "ts": 1331,
+      "html": 443
+    }
+  },
+  "modules": [
+    {
+      "name": "features",
+      "files": 27,
+      "lines": 1229,
+      "languages": {
+        "ts": 913,
+        "html": 316
+      },
+      "decisionsPer100Lines": 4.1,
+      "complexityFactor": 0.76,
+      "uses": [
+        "core",
+        "shared"
+      ],
+      "usedBy": [],
+      "testFiles": 4,
+      "testLines": 1262,
+      "legacyFiles": 0,
+      "upgradeFiles": 18,
+      "upgradeLines": 877,
+      "upgradeWeightedLines": 263,
+      "breakingFiles": 0
+    },
+    {
+      "name": "core",
+      "files": 15,
+      "lines": 336,
+      "languages": {
+        "html": 98,
+        "ts": 238
+      },
+      "decisionsPer100Lines": 5.4,
+      "complexityFactor": 1,
+      "uses": [
+        "shared"
+      ],
+      "usedBy": [
+        "(racine)",
+        "features",
+        "shared"
+      ],
+      "testFiles": 2,
+      "testLines": 598,
+      "legacyFiles": 0,
+      "upgradeFiles": 9,
+      "upgradeLines": 223,
+      "upgradeWeightedLines": 67,
+      "breakingFiles": 0
+    },
+    {
+      "name": "(hors racine)",
+      "files": 5,
+      "lines": 93,
+      "languages": {
+        "ts": 74,
+        "html": 19
+      },
+      "decisionsPer100Lines": 9.7,
+      "complexityFactor": 1.5,
+      "uses": [
+        "(racine)"
+      ],
+      "usedBy": [],
+      "testFiles": 0,
+      "testLines": 0,
+      "legacyFiles": 0,
+      "upgradeFiles": 2,
+      "upgradeLines": 17,
+      "upgradeWeightedLines": 5,
+      "breakingFiles": 0
+    },
+    {
+      "name": "(racine)",
+      "files": 4,
+      "lines": 84,
+      "languages": {
+        "html": 3,
+        "ts": 81
+      },
+      "decisionsPer100Lines": 0,
+      "complexityFactor": 0.75,
+      "uses": [
+        "core"
+      ],
+      "usedBy": [
+        "(hors racine)"
+      ],
+      "testFiles": 0,
+      "testLines": 0,
+      "legacyFiles": 0,
+      "upgradeFiles": 3,
+      "upgradeLines": 81,
+      "upgradeWeightedLines": 24,
+      "breakingFiles": 0
+    },
+    {
+      "name": "shared",
+      "files": 3,
+      "lines": 32,
+      "languages": {
+        "html": 7,
+        "ts": 25
+      },
+      "decisionsPer100Lines": 12.5,
+      "complexityFactor": 1.5,
+      "uses": [
+        "core"
+      ],
+      "usedBy": [
+        "core",
+        "features"
+      ],
+      "testFiles": 0,
+      "testLines": 0,
+      "legacyFiles": 0,
+      "upgradeFiles": 2,
+      "upgradeLines": 25,
+      "upgradeWeightedLines": 8,
+      "breakingFiles": 0
+    }
+  ],
+  "dependencies": {
+    "count": 28,
+    "items": [
+      {
+        "name": "@angular/animations",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/common",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/compiler",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/core",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/forms",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/platform-browser",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/platform-browser-dynamic",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/router",
+        "version": "20.3.9",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@rx-angular/cdk",
+        "version": "20.0.0",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@rx-angular/template",
+        "version": "20.0.0",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "marked",
+        "version": "^16.4.1",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "rxjs",
+        "version": "^7.4.0",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "tslib",
+        "version": "^2.3.0",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "zone.js",
+        "version": "~0.15.1",
+        "kind": "dependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@analogjs/vite-plugin-angular",
+        "version": "^1.22.4",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/build",
+        "version": "20.3.9",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/cli",
+        "version": "20.3.9",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@angular/compiler-cli",
+        "version": "20.3.9",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@playwright/test",
+        "version": "^1.56.1",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@types/marked",
+        "version": "^6.0.0",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "@vitest/ui",
+        "version": "^3.2.4",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "husky",
+        "version": "^8.0.3",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "jsdom",
+        "version": "^27.1.0",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "lint-staged",
+        "version": "^16.1.2",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "playwright",
+        "version": "^1.56.1",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "prettier",
+        "version": "^3.1.1",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "typescript",
+        "version": "~5.9.3",
+        "kind": "devDependencies",
+        "file": "package.json"
+      },
+      {
+        "name": "vitest",
+        "version": "^3.2.4",
+        "kind": "devDependencies",
+        "file": "package.json"
+      }
+    ]
+  },
+  "internalDependencies": {
+    "prefixes": [],
+    "feedTokens": [],
+    "registries": [],
+    "items": []
+  },
+  "units": {
+    "restEndpoints": 0,
+    "graphqlOperations": {
+      "query": 0,
+      "mutation": 0,
+      "subscription": 0
+    },
+    "soapOperations": 0,
+    "dbTables": 0,
+    "entities": 0,
+    "sqlStatements": 0,
+    "remoteFunctions": 0,
+    "screens": 18,
+    "routes": 13,
+    "contractRequests": 0,
+    "scheduledJobs": 0,
+    "messaging": 0
+  },
+  "legacy": {},
+  "outsideCode": {
+    "build": {
+      "files": 1,
+      "lines": 61
+    },
+    "breaking": {
+      "files": 0,
+      "lines": 0,
+      "weighted": 0
+    }
+  },
+  "infrastructure": {
+    "files": {
+      "ci": [
+        ".github/workflows/lint.yml",
+        ".github/workflows/playwright.yml"
+      ],
+      "containers": [],
+      "iac": [],
+      "kubernetes": [],
+      "config": [],
+      "platform": [],
+      "scripts": []
+    },
+    "counts": {
+      "ci": 2,
+      "containers": 0,
+      "iac": 0,
+      "kubernetes": 0,
+      "config": 0,
+      "platform": 0,
+      "scripts": 0
+    },
+    "components": [
+      {
+        "kind": "runtime",
+        "name": "Node.js",
+        "version": "20",
+        "file": ".github/workflows/lint.yml",
+        "evidence": "node-version: '20"
+      }
+    ],
+    "missing": [
+      "deployment"
+    ]
+  },
+  "architecture": {
+    "front": {
+      "kind": "Angular 20.3.9",
+      "modules": [
+        "(hors racine)",
+        "(racine)",
+        "core",
+        "features",
+        "shared"
+      ],
+      "lines": 1774,
+      "legacy": []
+    },
+    "back": null,
+    "systems": [],
+    "externalHosts": [
+      {
+        "host": "api.realworld.show",
+        "count": 1
+      }
+    ],
+    "hosting": []
+  },
+  "legacyShare": {
+    "files": 0,
+    "lines": 0,
+    "filesPercent": 0,
+    "linesPercent": 0
+  },
+  "notes": [
+    "Lines exclude blank lines and comment-only lines.",
+    "Complexity counts decision points per 100 lines (an approximation of cyclomatic complexity); the factor is relative to the repository median, between 0.75 and 1.5.",
+    "Coupling and test attribution come from imports and folder names: an approximation."
+  ],
+  "scope": {
+    "rows": [
+      {
+        "module": "features",
+        "impact": "upgrade",
+        "lines": 877,
+        "files": 18,
+        "moduleLines": 1229,
+        "moduleFiles": 27,
+        "complexityFactor": 0.76,
+        "couplingFactor": 1,
+        "noTestsFactor": 1,
+        "points": 2
+      },
+      {
+        "module": "core",
+        "impact": "upgrade",
+        "lines": 223,
+        "files": 9,
+        "moduleLines": 336,
+        "moduleFiles": 15,
+        "complexityFactor": 1,
+        "couplingFactor": 1.15,
+        "noTestsFactor": 1,
+        "points": 0.8
+      },
+      {
+        "module": "(hors racine)",
+        "impact": "unchanged",
+        "lines": 93,
+        "files": 5,
+        "moduleLines": 93,
+        "moduleFiles": 5,
+        "complexityFactor": 1.5,
+        "couplingFactor": 1,
+        "noTestsFactor": 1,
+        "points": 0
+      },
+      {
+        "module": "(racine)",
+        "impact": "unchanged",
+        "lines": 84,
+        "files": 4,
+        "moduleLines": 84,
+        "moduleFiles": 4,
+        "complexityFactor": 0.75,
+        "couplingFactor": 1.05,
+        "noTestsFactor": 1,
+        "points": 0
+      },
+      {
+        "module": "shared",
+        "impact": "unchanged",
+        "lines": 32,
+        "files": 3,
+        "moduleLines": 32,
+        "moduleFiles": 3,
+        "complexityFactor": 1.5,
+        "couplingFactor": 1.1,
+        "noTestsFactor": 1,
+        "points": 0
+      },
+      {
+        "module": "(build et configuration)",
+        "impact": "upgrade",
+        "lines": 61,
+        "files": 1,
+        "complexityFactor": 1,
+        "couplingFactor": 1,
+        "noTestsFactor": 1,
+        "points": 0.2
+      }
+    ],
+    "unknownModules": [],
+    "unchangedWithBreakingChanges": [],
+    "touchedFiles": 28,
+    "touchedLines": 1161,
+    "newLinesEstimate": 0,
+    "measured": "full",
+    "estimatedLines": 0,
+    "points": 3,
+    "size": "S",
+    "range": [
+      2,
+      6
+    ],
+    "openUnknowns": {
+      "high": "1"
+    },
+    "rangeWidening": 1.15,
+    "confidence": "low (not calibrated: no slice delivered yet)",
+    "upgradeBasis": "files that use @angular/common, @angular/core, @angular/forms, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @rx-angular/template",
+    "formula": "points = lines/100 x impact (rewrite 1, change 0.3, upgrade on the files that use what changes only: 0.3, or 1 when the target removed the integration they use; build and configuration 0.3; unchanged 0) x complexity factor x coupling factor (1 + 0.05 per dependent module, max 5) x 1.3 when the module has no tests; new components and unmeasured code: estimated lines/100. Size: S < 30, M < 100, L < 300, XL >= 300 points."
+  },
+  "options": [
+    {
+      "label": "1 Angular 22 et Node 24",
+      "impact": {
+        "features": "upgrade",
+        "core": "upgrade"
+      },
+      "new": {},
+      "rows": [
+        {
+          "module": "features",
+          "impact": "upgrade",
+          "lines": 877,
+          "files": 18,
+          "moduleLines": 1229,
+          "moduleFiles": 27,
+          "complexityFactor": 0.76,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 2
+        },
+        {
+          "module": "core",
+          "impact": "upgrade",
+          "lines": 223,
+          "files": 9,
+          "moduleLines": 336,
+          "moduleFiles": 15,
+          "complexityFactor": 1,
+          "couplingFactor": 1.15,
+          "noTestsFactor": 1,
+          "points": 0.8
+        },
+        {
+          "module": "(hors racine)",
+          "impact": "unchanged",
+          "lines": 93,
+          "files": 5,
+          "moduleLines": 93,
+          "moduleFiles": 5,
+          "complexityFactor": 1.5,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "(racine)",
+          "impact": "unchanged",
+          "lines": 84,
+          "files": 4,
+          "moduleLines": 84,
+          "moduleFiles": 4,
+          "complexityFactor": 0.75,
+          "couplingFactor": 1.05,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "shared",
+          "impact": "unchanged",
+          "lines": 32,
+          "files": 3,
+          "moduleLines": 32,
+          "moduleFiles": 3,
+          "complexityFactor": 1.5,
+          "couplingFactor": 1.1,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "(build et configuration)",
+          "impact": "upgrade",
+          "lines": 61,
+          "files": 1,
+          "complexityFactor": 1,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 0.2
+        }
+      ],
+      "unknownModules": [],
+      "unchangedWithBreakingChanges": [],
+      "touchedFiles": 28,
+      "touchedLines": 1161,
+      "newLinesEstimate": 0,
+      "measured": "full",
+      "estimatedLines": 0,
+      "points": 3,
+      "size": "S",
+      "range": [
+        2,
+        6
+      ],
+      "openUnknowns": {
+        "high": "1"
+      },
+      "rangeWidening": 1.15,
+      "confidence": "low (not calibrated: no slice delivered yet)",
+      "upgradeBasis": "files that use @angular/common, @angular/core, @angular/forms, @angular/platform-browser, @angular/platform-browser-dynamic, @angular/router, @rx-angular/template",
+      "formula": "points = lines/100 x impact (rewrite 1, change 0.3, upgrade on the files that use what changes only: 0.3, or 1 when the target removed the integration they use; build and configuration 0.3; unchanged 0) x complexity factor x coupling factor (1 + 0.05 per dependent module, max 5) x 1.3 when the module has no tests; new components and unmeasured code: estimated lines/100. Size: S < 30, M < 100, L < 300, XL >= 300 points."
+    },
+    {
+      "label": "2 Conteneuriser",
+      "impact": {},
+      "new": {
+        "docker": "60"
+      },
+      "rows": [
+        {
+          "module": "features",
+          "impact": "unchanged",
+          "lines": 1229,
+          "files": 27,
+          "moduleLines": 1229,
+          "moduleFiles": 27,
+          "complexityFactor": 0.76,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "core",
+          "impact": "unchanged",
+          "lines": 336,
+          "files": 15,
+          "moduleLines": 336,
+          "moduleFiles": 15,
+          "complexityFactor": 1,
+          "couplingFactor": 1.15,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "(hors racine)",
+          "impact": "unchanged",
+          "lines": 93,
+          "files": 5,
+          "moduleLines": 93,
+          "moduleFiles": 5,
+          "complexityFactor": 1.5,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "(racine)",
+          "impact": "unchanged",
+          "lines": 84,
+          "files": 4,
+          "moduleLines": 84,
+          "moduleFiles": 4,
+          "complexityFactor": 0.75,
+          "couplingFactor": 1.05,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "shared",
+          "impact": "unchanged",
+          "lines": 32,
+          "files": 3,
+          "moduleLines": 32,
+          "moduleFiles": 3,
+          "complexityFactor": 1.5,
+          "couplingFactor": 1.1,
+          "noTestsFactor": 1,
+          "points": 0
+        },
+        {
+          "module": "docker",
+          "impact": "new",
+          "lines": 60,
+          "files": null,
+          "complexityFactor": 1,
+          "couplingFactor": 1,
+          "noTestsFactor": 1,
+          "points": 0.6
+        }
+      ],
+      "unknownModules": [],
+      "unchangedWithBreakingChanges": [],
+      "touchedFiles": 0,
+      "touchedLines": 0,
+      "newLinesEstimate": 60,
+      "measured": "full",
+      "estimatedLines": 0,
+      "points": 1,
+      "size": "S",
+      "range": [
+        1,
+        2
+      ],
+      "openUnknowns": {
+        "high": "1"
+      },
+      "rangeWidening": 1.15,
+      "confidence": "low (not calibrated: no slice delivered yet)",
+      "formula": "points = lines/100 x impact (rewrite 1, change 0.3, upgrade on the files that use what changes only: 0.3, or 1 when the target removed the integration they use; build and configuration 0.3; unchanged 0) x complexity factor x coupling factor (1 + 0.05 per dependent module, max 5) x 1.3 when the module has no tests; new components and unmeasured code: estimated lines/100. Size: S < 30, M < 100, L < 300, XL >= 300 points."
+    }
+  ],
+  "mermaid": "flowchart LR\n  m_features[\"features<br/>27 fichiers · 1 229 l.\"]:::upgrade\n  m_core[\"core<br/>15 fichiers · 336 l.\"]:::upgrade\n  m__hors_racine_[\"(hors racine)<br/>5 fichiers · 93 l.\"]:::unchanged\n  m__racine_[\"(racine)<br/>4 fichiers · 84 l.\"]:::unchanged\n  m_shared[\"shared<br/>3 fichiers · 32 l.\"]:::unchanged\n  m_features --> m_core\n  m_features --> m_shared\n  m_core --> m_shared\n  m__hors_racine_ --> m__racine_\n  m__racine_ --> m_core\n  m_shared --> m_core\n  classDef rewrite fill:#fde2e1,stroke:#c0392b\n  classDef change fill:#fff3cd,stroke:#b7950b\n  classDef upgrade fill:#fff8e1,stroke:#b7950b,stroke-dasharray:2 2\n  classDef unchanged fill:#e8f5e9,stroke:#2e7d32\n  classDef new fill:#e3f2fd,stroke:#1565c0,stroke-dasharray:4 3",
+  "architectureMermaid": "flowchart LR\n  users([Utilisateurs])\n  m_tier_front[\"Angular 20.3.9<br/>1 774 lignes\"]:::upgrade\n  m_hosting[\"Hébergement<br/>non décrit dans le dépôt\"]:::legacy\n  m_external[\"API externes<br/>api.realworld.show\"]\n  users --> m_tier_front\n  m_tier_front -.-|déployé sur| m_hosting\n  m_tier_front -.-> m_external\n  classDef rewrite fill:#fde2e1,stroke:#c0392b\n  classDef change fill:#fff3cd,stroke:#b7950b\n  classDef upgrade fill:#fff8e1,stroke:#b7950b,stroke-dasharray:2 2\n  classDef unchanged fill:#e8f5e9,stroke:#2e7d32\n  classDef legacy fill:#fde2e1,stroke:#c0392b,stroke-dasharray:4 3"
+}

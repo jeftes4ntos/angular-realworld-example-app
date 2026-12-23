@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bilan de santé — Conduit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap">
+<style>
+  :root {
+    --cyan: #05c3de; --cyan-700: #027a8b; --cyan-tint: #e4fcff; --cyan-strong: #c5f5fb;
+    --red: #e54b2c; --red-700: #a53017; --red-tint: #f8f3f3; --red-strong: #fbe3dd;
+    --ink: #151515; --text: #4a4b4e; --muted: #6d6e71; --line: #e7e6e6; --bg: #ffffff;
+    --font: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--font); font-size: 15px; line-height: 1.5; }
+  .page { max-width: 960px; margin: 0 auto; padding: 48px 40px 40px; }
+  .eyebrow { margin: 0; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--cyan-700); }
+  .eyebrow.red { color: var(--red-700); }
+  .top { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; flex-wrap: wrap; }
+  .date { font-size: 13px; color: var(--muted); }
+  h1 { margin: 10px 0 0; font-weight: 400; font-size: 64px; line-height: 1; letter-spacing: -.02em; color: var(--ink); }
+  .repo { margin: 10px 0 0; font-size: 15px; color: var(--muted); }
+  .repo code { font-size: 14px; }
+  h2 { margin: 0; font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink); }
+  section { margin-top: 40px; }
+
+  /* Key figures: type of modernization, scope, security, three columns */
+  .kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 32px; }
+  .kpi { border-radius: 24px; padding: 22px 24px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .kpi.type { border: 2px solid var(--line); }
+  .kpi.scope { background: var(--cyan-tint); }
+  .kpi.sec { background: var(--red-tint); }
+  .big { display: flex; align-items: center; gap: 14px; }
+  .tile { width: 64px; height: 64px; flex: none; border: 6px solid var(--cyan); border-radius: 16px; background: var(--cyan-tint); display: grid; place-items: center; font-size: 34px; font-weight: 700; color: var(--ink); }
+  .big h3 { margin: 0; font-size: 26px; line-height: 1.1; color: var(--ink); }
+  .size { font-size: 64px; font-weight: 300; line-height: 1; color: var(--cyan-700); }
+  .crit { font-size: 64px; font-weight: 300; line-height: 1; color: var(--red); }
+  .crit.none { font-size: 28px; font-weight: 500; color: var(--muted); }
+  .big p { margin: 0; font-size: 14px; color: var(--ink); font-weight: 600; line-height: 1.3; }
+  .big p span { display: block; font-weight: 400; color: var(--muted); font-size: 13px; }
+  .kpi .line { margin: 0; font-size: 13.5px; line-height: 1.4; }
+  .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .chips li { display: flex; align-items: center; gap: 6px; border: 1.5px solid var(--line); border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 500; color: var(--ink); }
+  .chips li::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+  .chips li.on { border-color: var(--cyan); font-weight: 700; }
+  .chips li.on::before { background: var(--cyan); }
+  .chips li.next { border-style: dashed; }
+  .nums { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 12px; }
+  .nums b { display: block; font-size: 18px; font-weight: 600; color: var(--ink); font-variant-numeric: tabular-nums; }
+  .nums span { font-size: 12px; color: var(--muted); }
+  .bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #fff; }
+  .bar i { display: block; height: 100%; }
+  .legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 0; padding: 0; list-style: none; font-size: 12px; }
+  .legend li { display: flex; align-items: center; gap: 5px; }
+  .legend li::before { content: ""; width: 9px; height: 9px; border-radius: 2px; background: var(--c); }
+  .kpi .note { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+
+  /* From → to */
+  .fromto { display: grid; grid-template-columns: 1fr 40px 1fr; gap: 16px; align-items: stretch; margin-top: 14px; }
+  .box { border-radius: 24px; padding: 24px 28px; }
+  .box.now { background: var(--red-tint); }
+  .box.target { background: var(--cyan-tint); }
+  .box h3 { margin: 6px 0 10px; font-size: 24px; color: var(--ink); }
+  .box p { margin: 0 0 8px; font-size: 14.5px; }
+  .arrow { display: grid; place-items: center; font-size: 28px; color: var(--ink); }
+
+  /* Roadmap */
+  .roadmap { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 0; counter-reset: step; }
+  .roadmap li { display: grid; grid-template-columns: 44px 1fr auto; gap: 16px; align-items: start; padding: 16px 0; border-bottom: 1px solid var(--line); counter-increment: step; }
+  .roadmap li::before { content: counter(step); width: 36px; height: 36px; border-radius: 50%; background: var(--cyan-strong); color: var(--ink); font-weight: 700; display: grid; place-items: center; }
+  .roadmap li.later::before { background: var(--line); }
+  .roadmap h4 { margin: 0 0 2px; font-size: 17px; color: var(--ink); }
+  .roadmap p { margin: 0; font-size: 14px; }
+  .tag { display: inline-block; margin-left: 8px; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--cyan-700); background: var(--cyan-tint); border-radius: 999px; padding: 2px 10px; vertical-align: 2px; }
+  .tag.red { color: var(--red-700); background: var(--red-tint); }
+  .step-size { text-align: right; white-space: nowrap; }
+  .step-size b { display: block; font-size: 20px; color: var(--ink); }
+  .step-size span { font-size: 12px; color: var(--muted); }
+
+  /* Risks */
+  .risks { list-style: none; margin: 14px 0 0; padding: 0; counter-reset: risk; }
+  .risks li { display: grid; grid-template-columns: 44px 1fr; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--line); counter-increment: risk; }
+  .risks li::before { content: counter(risk); width: 36px; height: 36px; border-radius: 50%; background: var(--red-strong); color: var(--ink); font-weight: 700; display: grid; place-items: center; }
+  .risks h4 { margin: 0 0 2px; font-size: 17px; color: var(--ink); }
+  .risks p { margin: 0; font-size: 14px; }
+
+  footer { margin-top: 48px; font-size: 12px; color: var(--muted); }
+
+  @media (max-width: 720px) {
+    .page { padding: 32px 16px; }
+    h1 { font-size: 44px; }
+    .kpis { grid-template-columns: 1fr; }
+    .fromto { grid-template-columns: 1fr; }
+    .arrow { transform: rotate(90deg); }
+    .roadmap li { grid-template-columns: 44px 1fr; }
+    .step-size { grid-column: 2; text-align: left; }
+  }
+  @media print {
+    .page { padding: 0; }
+    section, li, .box, .scope { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+<main class="page">
+  <div class="top"><p class="eyebrow red">Gologic · Bilan de santé applicatif</p><p class="date">23 de dezembro de 2026</p></div>
+  <h1>Conduit</h1>
+  <p class="repo">Dépôt <code>jeftes4ntos/angular-realworld-example-app</code></p>
+  <section class="kpis" aria-label="Chiffres clés">
+    <div class="kpi type">
+      <p class="eyebrow">Type de modernisation</p>
+      <div class="big"><div class="tile" aria-hidden="true">R</div><h3>Replatform</h3></div>
+      <p class="line">O Angular sobe da versão 20 para a 22 e o Node de 20 para 24, depois a aplicação ganha uma imagem Docker. Não há reescrita: o comportamento não muda.</p>
+      <ul class="chips"><li class="next">Rehost</li><li class="on">Replatform</li><li>Refactor</li><li>Rebuild</li></ul>
+    </div>
+    <div class="kpi scope">
+      <p class="eyebrow">Ampleur</p>
+      <div class="big"><div class="size" aria-hidden="true">S</div><p>Petite<span>3 points</span></p></div>
+      <div class="nums">
+        <div><b>28</b><span>fichiers touchés</span></div>
+        <div><b>1 161</b><span>lignes touchées</span></div>
+        <div><b>2–6</b><span>fourchette (points)</span></div>
+        <div><b>2</b><span>étapes</span></div>
+      </div>
+      <p class="note">Confiance faible tant qu'aucune étape n'est livrée. Fourchette élargie pour 1 inconnu ouvert. Não conta: ajustes de CI e documentação; a API externa está fora do escopo.</p>
+    </div>
+    <div class="kpi sec">
+      <p class="eyebrow red">Enjeu de sécurité</p>
+      <div class="big"><div class="crit">105</div><p>vulnérabilités connues<span>critiques ou élevées</span></p></div>
+      <div class="bar" role="img" aria-label="8 critiques, 97 élevées, 58 moyennes, 6 faibles"><i style="width:4.7%; background:#a53017"></i><i style="width:57.4%; background:#e54b2c"></i><i style="width:34.3%; background:#f0a48f"></i><i style="width:3.6%; background:#d9d6d6"></i></div>
+      <ul class="legend"><li style="--c:#a53017">8 critiques</li><li style="--c:#e54b2c">97 élevées</li><li style="--c:#f0a48f">58 moyennes</li><li style="--c:#d9d6d6">6 faibles</li></ul>
+      <p class="line">34 avisos altos em dependências de execução, incluindo Angular 20.3.9. Angular 20 e Node 20 estão fora de suporte.</p>
+      <p class="note">OSV.dev no commit 8e67bef; Dependabot desativado no repositório.</p>
+    </div>
+  </section>
+  <section aria-labelledby="fromto-h">
+    <h2 id="fromto-h">On part d'où, pour aller où</h2>
+    <div class="fromto">
+      <div class="box now"><p class="eyebrow red">Aujourd'hui</p><h3>Angular 20, Node 20</h3><p>Framework e runtime fora de suporte</p><p>Nenhuma descrição de implantação no repositório</p></div>
+      <div class="arrow" aria-hidden="true">→</div>
+      <div class="box target"><p class="eyebrow">Cible</p><h3>Angular 22, Node 24, Docker</h3><p>Dependências em versões suportadas</p><p>Imagem Docker reproduzível</p></div>
+    </div>
+  </section>
+  <section aria-labelledby="road-h">
+    <h2 id="road-h">Feuille de route</h2>
+    <ol class="roadmap">
+      <li><div><h4>Angular 22, Node 24 e correções de dependências <span class="tag red">Replatform</span></h4><p>Atualiza o Angular, o Node e as dependências com falhas conhecidas; validada pelos testes existentes.</p></div><div class="step-size"><b>S</b><span>3 points</span></div></li>
+      <li class="later"><div><h4>Conteneurizar (Docker multi-stage + nginx) <span class="tag">Rehost</span></h4><p>Entrega a imagem Docker da aplicação; depende da etapa 1 e da definição da plataforma alvo.</p></div><div class="step-size"><b>S</b><span>1 points</span></div></li>
+    </ol>
+  </section>
+  <section aria-labelledby="risk-h">
+    <h2 id="risk-h" style="color: var(--red-700)">Risques de ne pas moderniser</h2>
+    <ol class="risks">
+      <li><div><h4>Falhas de segurança altas em componentes que rodam no navegador dos usuários</h4><p>34 avisos altos em dependências de execução, incluindo Angular 20.3.9 (OSV.dev).</p></div></li>
+      <li><div><h4>Sem correções oficiais do framework</h4><p>Angular 20 saiu de suporte em 2026-11-28; Node 20 em 2026-04-30.</p></div></li>
+      <li><div><h4>Ambiente de produção não reproduzível</h4><p>Nenhum Dockerfile, IaC ou pipeline de implantação no repositório.</p></div></li>
+      <li><div><h4>A diferença de versões cresce a cada lançamento</h4><p>A versão mais recente do Angular já é a 22, duas majors à frente da usada.</p></div></li>
+    </ol>
+  </section>
+  <footer>Source : brief de modernisation Conduit, 23 de dezembro de 2026 — <code>docs/modernization/brief.md</code>, mesure au commit 8e67bef.</footer>
+</main>
+</body>
+</html>
