@@ -94,7 +94,14 @@
                   ></textarea>
                 </div>
                 <div class="card-footer">
-                  <img [src]="currentUser?.image === null ? '' : currentUser?.image" class="comment-author-img" />
+                  <img
+                    [src]="
+                      $safeNavigationMigration(currentUser?.image) === null
+                        ? ''
+                        : $safeNavigationMigration(currentUser?.image)
+                    "
+                    class="comment-author-img"
+                  />
                   <button class="btn btn-sm btn-primary" type="submit">Post Comment</button>
                 </div>
               </fieldset>

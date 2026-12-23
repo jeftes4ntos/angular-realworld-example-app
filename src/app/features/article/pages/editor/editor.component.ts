@@ -1,4 +1,4 @@
-import { Component, DestroyRef, inject, OnInit } from '@angular/core';
+import { Component, DestroyRef, inject, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { FormControl, FormGroup, ReactiveFormsModule, UntypedFormGroup } from '@angular/forms';
 import { ActivatedRoute, Router } from '@angular/router';
 import { combineLatest } from 'rxjs';
@@ -17,6 +17,7 @@ interface ArticleForm {
 @Component({
   selector: 'app-editor-page',
   templateUrl: './editor.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [ListErrorsComponent, ReactiveFormsModule],
 })
 export default class EditorComponent implements OnInit {

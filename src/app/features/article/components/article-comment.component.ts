@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output, inject } from '@angular/core';
+import { Component, EventEmitter, Input, Output, inject, ChangeDetectionStrategy } from '@angular/core';
 import { UserService } from '../../../core/auth/services/user.service';
 import { User } from '../../../core/auth/user.model';
 import { RouterLink } from '@angular/router';
@@ -36,6 +36,7 @@ import { AsyncPipe, DatePipe } from '@angular/common';
       </div>
     }
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   imports: [RouterLink, DatePipe, AsyncPipe],
 })
 export class ArticleCommentComponent {
