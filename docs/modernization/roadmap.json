@@ -27,7 +27,7 @@
       "blockedBy": [],
       "runner": "gologic-modernization",
       "optional": false,
-      "note": "e2e: 21 falhas idênticas antes e depois (API pública); ver relatório",
+      "note": "Baseline e2e conhecido (aceito pelo usuário, investigar depois): 21 falhas idênticas antes e depois da migração (articles, comments, navigation, social; dependem da API pública); ver relatório",
       "status": "done",
       "startedAt": "2026-12-23T12:08:49-05:00",
       "finishedAt": "2026-12-23T15:12:00-05:00",

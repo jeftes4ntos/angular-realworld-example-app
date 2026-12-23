@@ -33,6 +33,12 @@ Ajustes de código (todos neutros em comportamento):
 | `npm run format:check`  | ⚠️ falha em 70 arquivos (inclui arquivos não tocados: `src/index.html`, `src/styles.css`) | ⚠️ idem, 70 arquivos; não verificado no commit-base com checkout limpo |
 | `npm audit`             | 8 críticos / 97 altos / 58 médios / 6 baixos (brief, OSV)                                 | 7 médios, 0 altos, 0 críticos                                          |
 
+**Decisões do usuário (2026-12-23, pós-etapa):**
+
+1. **e2e: baseline conhecido aceito**, investigar depois. As 21 falhas conhecidas: `articles.spec.ts` (31, 49, 70, 143, 168, 190), `comments.spec.ts` (30, 37, 48, 64, 78, 101, 108, 117), `navigation.spec.ts` (60, 106, 134, 155, 192, 209), `social.spec.ts` (109). Não bloqueia o `done`.
+2. **Formatação:** commit separado `style: apply prettier`; depois dele `format:check` ✅, `npm test` ✅ 180/180, `npm run build` ✅ (11 arquivos com mudança real; o restante era só fim de linha CRLF do Windows).
+3. **Navegadores:** sem requisito; `.browserslistrc` alinhado ao suporte do Angular 22 (últimas 2 Chrome, 1 Firefox, 2 Edge, 2 Safari, 2 iOS, Firefox ESR). Build sem o aviso de navegadores e `npm test` ✅ 180/180. Efeito: o CSS/JS gerado deixa de mirar navegadores antigos.
+
 > [!WARNING]
 > O e2e **não está verde**, nem antes nem depois. As falhas são as mesmas (conjunto idêntico nas duas execuções após a migração; o baseline tinha 1 a mais, `social.spec.ts:129`, que passou depois). São testes que criam artigos/comentários na API pública `api.realworld.show` (`articles`, `comments`, `navigation`, `social`); a API respondia 200 em leitura. A causa não foi investigada: não há evidência de regressão da migração, mas a prova de paridade e2e fica **parcial** (21 testes ok nos dois estados).
 
